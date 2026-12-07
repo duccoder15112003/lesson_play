@@ -18,7 +18,7 @@ All application code, database migrations, seed scripts, security headers, and a
 3. **Interactive Player, Studio, Community, Assignments & AI:**
    - Bilingual `next-intl` routing (`vi` default at `/`, `en` at `/en/...`), marketing & pricing routes (`/`, `/features`, `/about`, `/about/template/[slug]`, `/price-plans`, `/price-plans/school`), auth routes (`/account/login`, `/account/basicsignup`, `/account/settings`, `/auth/callback`).
    - `GameShell` (`Loading -> Start -> Playing -> End`), 12 dynamically loaded Standard templates with keyboard/tap DnD alternatives and `>= 44x44px` touch targets, 3 Visual styles (`Classic`, `Clouds`, `Underwater`), Web Audio synthesized SFX, `SwitchTemplateSidebar`, `ShareModal` (QR + social), `EmbedModal` + `/embed/[id]` + `/api/oembed`, `SetAssignmentModal`, `/resource/[id]/print`.
-   - `/community`, `/teacher/[id]`, `/create` (studio editor + `POST /api/v1/ai/generate` with Claude + deterministic mock fallback + 4 MB TXT/PDF/DOCX extraction), `/myactivities` (folders + visibility + Make Public + 3-item Basic quota bar), `/play/[code]`, `/myresults` & `/myresults/[id]` (Recharts distribution, per-question & per-student breakdown, CSV export, Realtime updates).
+   - `/community`, `/teacher/[id]`, `/create` (studio editor + `POST /api/v1/ai/generate` with NVIDIA NIM + deterministic mock fallback + 4 MB TXT/PDF/DOCX extraction), `/myactivities` (folders + visibility + Make Public + 3-item Basic quota bar), `/play/[code]`, `/myresults` & `/myresults/[id]` (Recharts distribution, per-question & per-student breakdown, CSV export, Realtime updates).
 4. **Security Headers (`next.config.ts`):**
    - Negative-lookahead `/((?!embed|vi/embed|en/embed).*)` enforces `X-Frame-Options: SAMEORIGIN` and `Content-Security-Policy` with `frame-ancestors 'self'`.
    - `/embed/:path*` and `/:locale/embed/:path*` enforce `Content-Security-Policy` with `frame-ancestors *` and omit `X-Frame-Options`.
@@ -34,7 +34,7 @@ All application code, database migrations, seed scripts, security headers, and a
    - The Docker Desktop Linux engine daemon is stopped in the local development machine (`docker info` fails with missing `dockerDesktopLinuxEngine` pipe).
    - Consequently, `tests/integration/rls.test.ts` probes Supabase reachability and explicitly skips live Postgres assertions when `NEXT_PUBLIC_SUPABASE_URL` / `SUPABASE_SERVICE_ROLE_KEY` are unreachable (never faking a pass).
 2. **Live Cloud Deployment & OAuth Verification:**
-   - No Supabase Cloud project, Vercel project, Google OAuth client credentials, or live `ANTHROPIC_API_KEY` were provisioned during implementation.
+   - No Supabase Cloud project, Vercel project, Google OAuth client credentials, or live `NVIDIA_API_KEY` were provisioned during implementation.
 3. **Full Smoke E2E ran in offline-fallback mode only:**
    - Without Supabase, `tests/e2e/smoke-and-a11y.spec.ts` exercises login → create → play → switch → assign → submit → results against intercepted API routes. The live branch (seeded `standard@demo.local`) must be re-run after Step 4 below with real credentials.
 
@@ -55,8 +55,9 @@ Verified against `src/lib/public-env.ts`, `src/lib/env.ts`, and `.env.example`:
 | `NEXT_PUBLIC_SUPABASE_URL` | Public | For live DB/Auth | Supabase project URL (`https://<project-ref>.supabase.co`) |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Public | For live DB/Auth | Supabase `anon` public key |
 | `SUPABASE_SERVICE_ROLE_KEY` | **Server-only** | For seed & submissions | Supabase `service_role` secret key (**never** expose to client) |
-| `ANTHROPIC_API_KEY` | **Server-only** | Optional | Claude API key; falls back to deterministic bilingual mock generator when unset |
-| `ANTHROPIC_MODEL` | **Server-only** | Optional | Defaults to `claude-sonnet-5-5` |
+| `NVIDIA_API_KEY` | **Server-only** | Optional | NVIDIA NIM API key (build.nvidia.com); falls back to deterministic bilingual mock generator when unset |
+| `NVIDIA_MODEL` | **Server-only** | Optional | Defaults to `nvidia/nemotron-3.5-bolt-e4b` |
+| `NVIDIA_API_URL` | **Server-only** | Optional | Defaults to `https://integrate.api.nvidia.com/v1/chat/completions` (must be https) |
 
 ---
 
@@ -108,10 +109,11 @@ This populates the localized tags, 40+ original bilingual activities across all 
    - `SUPABASE_SERVICE_ROLE_KEY` = `<service-role-key>` (mark as Sensitive / Server-only)
 3. *(Optional)* Add `NEXT_PUBLIC_DEMO_MODE=true` only on **Preview** deployments if stakeholders need the Demo Plan Switcher during QA.
 
-### Step 6: Optionally Enable Live Claude AI Generation
-To switch `/api/v1/ai/generate` from the deterministic mock generator to live Claude generation, add in Vercel:
-- `ANTHROPIC_API_KEY` = `<your-anthropic-api-key>`
-- `ANTHROPIC_MODEL` = `claude-sonnet-5-5` (or another supported Claude model)
+### Step 6: Optionally Enable Live NVIDIA AI Generation
+To switch `/api/v1/ai/generate` from the deterministic mock generator to live NVIDIA generation, add in Vercel (mark the key Sensitive, targets Production + Preview):
+- `NVIDIA_API_KEY` = `<your-nvidia-api-key>`
+- `NVIDIA_MODEL` = `nvidia/nemotron-3.5-bolt-e4b` (optional)
+- `NVIDIA_API_URL` = `https://integrate.api.nvidia.com/v1/chat/completions` (optional)
 
 ### Step 7: Post-Deploy Smoke & Security Header Verification
 After deploying to production, verify live endpoints and headers:

@@ -42,7 +42,7 @@ export interface AiGeneratedDraft {
   title: string;
   instruction: string;
   content: ContentJSON;
-  source: 'mock' | 'gemini';
+  source: 'mock' | 'nvidia';
   templateKey: TemplateKey;
   schemaType: SchemaType;
 }
@@ -65,16 +65,16 @@ const AiModelResponseSchema = z.object({
   content: ContentJSONSchema,
 });
 
-const DEFAULT_GEMINI_MODEL = 'gemini-2.5-flash';
-const GEMINI_TIMEOUT_MS = 45_000;
+const NVIDIA_TIMEOUT_MS = 45_000;
+const NVIDIA_MAX_TOKENS = 4096;
 
-const GeminiApiResponseSchema = z.object({
-  candidates: z
+const NvidiaChatResponseSchema = z.object({
+  choices: z
     .array(
       z.object({
-        content: z
+        message: z
           .object({
-            parts: z.array(z.object({ text: z.string().optional() })).optional(),
+            content: z.string().nullable().optional(),
           })
           .optional(),
       })
@@ -82,64 +82,67 @@ const GeminiApiResponseSchema = z.object({
     .optional(),
 });
 
-async function callGeminiJson(params: {
+/**
+ * Reasoning models may emit <think>...</think> blocks before the JSON answer.
+ * Strip them (including an unterminated trailing block) before parsing.
+ */
+export function stripReasoningBlocks(raw: string): string {
+  return raw
+    .replace(/<think>[\s\S]*?<\/think>/gi, '')
+    .replace(/<think>[\s\S]*$/i, '')
+    .trim();
+}
+
+async function callNvidiaJson(params: {
   apiKey: string;
+  apiUrl: string;
   model: string;
   systemPrompt: string;
   userPrompt: string;
 }): Promise<string> {
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
-    params.model
-  )}:generateContent`;
-
-  const response = await fetch(endpoint, {
+  const response = await fetch(params.apiUrl, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
-      'x-goog-api-key': params.apiKey,
+      Accept: 'application/json',
+      Authorization: `Bearer ${params.apiKey}`,
     },
     body: JSON.stringify({
-      systemInstruction: {
-        parts: [{ text: params.systemPrompt }],
-      },
-      contents: [
-        {
-          role: 'user',
-          parts: [{ text: params.userPrompt }],
-        },
+      model: params.model,
+      messages: [
+        { role: 'system', content: params.systemPrompt },
+        { role: 'user', content: params.userPrompt },
       ],
-      generationConfig: {
-        responseMimeType: 'application/json',
-        maxOutputTokens: 4096,
-      },
+      temperature: 1,
+      top_p: 0.95,
+      max_tokens: NVIDIA_MAX_TOKENS,
+      seed: 42,
+      parallel_tool_calls: true,
+      stream: false,
+      chat_template_kwargs: { enable_thinking: true },
     }),
-    signal: AbortSignal.timeout(GEMINI_TIMEOUT_MS),
+    signal: AbortSignal.timeout(NVIDIA_TIMEOUT_MS),
   });
 
   if (!response.ok) {
     throw new AiGeneratorError(
       'AI_UPSTREAM_ERROR',
-      `Gemini API returned status ${response.status}.`,
+      `NVIDIA API returned status ${response.status}.`,
       502
     );
   }
 
   const rawBody = (await response.json()) as unknown;
-  const parsed = GeminiApiResponseSchema.safeParse(rawBody);
+  const parsed = NvidiaChatResponseSchema.safeParse(rawBody);
   if (!parsed.success) {
     throw new AiGeneratorError(
       'AI_INVALID_OUTPUT',
-      'Unexpected Gemini API response structure.',
+      'Unexpected NVIDIA API response structure.',
       502
     );
   }
 
-  const textParts =
-    parsed.data.candidates?.[0]?.content?.parts
-      ?.map((part) => part.text ?? '')
-      .filter((text) => text.length > 0) ?? [];
-
-  return textParts.join('\n');
+  return parsed.data.choices?.[0]?.message?.content ?? '';
 }
 
 function getSchemaShapeGuide(schemaType: SchemaType): string {
@@ -635,7 +638,7 @@ export async function generateActivityDraft(
 
   const targetSchemaType: SchemaType = template.supportedSchemas[0] ?? 'QUESTION_SET';
   const serverEnv = getServerEnv();
-  const apiKey = serverEnv.geminiApiKey;
+  const apiKey = serverEnv.nvidiaApiKey;
 
   if (options?.forceMock || !apiKey) {
     return generateMockDraft(input, targetSchemaType);
@@ -644,19 +647,20 @@ export async function generateActivityDraft(
   const { systemPrompt, userPrompt } = buildAiPrompts(input, targetSchemaType);
 
   try {
-    const rawResponseText = await callGeminiJson({
+    const rawResponseText = await callNvidiaJson({
       apiKey,
-      model: serverEnv.geminiModel || DEFAULT_GEMINI_MODEL,
+      apiUrl: serverEnv.nvidiaApiUrl,
+      model: serverEnv.nvidiaModel,
       systemPrompt,
       userPrompt,
     });
 
-    const rawJsonText = stripJsonCodeFences(rawResponseText);
+    const rawJsonText = stripJsonCodeFences(stripReasoningBlocks(rawResponseText));
     const parsedJson = JSON.parse(rawJsonText) as unknown;
     const validated = AiModelResponseSchema.safeParse(parsedJson);
 
     if (!validated.success || validated.data.content.schemaType !== targetSchemaType) {
-      logger.warn('Gemini response did not match target ContentJSON schema', {
+      logger.warn('NVIDIA response did not match target ContentJSON schema', {
         targetSchemaType,
         templateKey: input.templateKey,
       });
@@ -671,7 +675,7 @@ export async function generateActivityDraft(
       title: validated.data.title,
       instruction: validated.data.instruction,
       content: validated.data.content,
-      source: 'gemini',
+      source: 'nvidia',
       templateKey: input.templateKey,
       schemaType: targetSchemaType,
     };
@@ -679,7 +683,7 @@ export async function generateActivityDraft(
     if (err instanceof AiGeneratorError) {
       throw err;
     }
-    logger.error('Gemini generation request failed', {
+    logger.error('NVIDIA generation request failed', {
       templateKey: input.templateKey,
       errorName: err instanceof Error ? err.name : 'UnknownError',
     });
