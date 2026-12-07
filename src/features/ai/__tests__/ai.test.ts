@@ -37,7 +37,7 @@ import { ContentJSONSchema, type SchemaType } from '@/features/templates/schemas
 import { resetInMemoryRateLimits } from '@/lib/rate-limit';
 
 beforeEach(() => {
-  vi.stubEnv('GEMINI_API_KEY', '');
+  vi.stubEnv('NVIDIA_API_KEY', '');
   vi.stubEnv('NEXT_PUBLIC_SUPABASE_URL', 'https://example.supabase.co');
   vi.stubEnv('NEXT_PUBLIC_SUPABASE_ANON_KEY', 'anon-test-key');
   resetInMemoryRateLimits();
@@ -264,62 +264,108 @@ describe('POST /api/v1/ai/generate', () => {
     expect(limitedBody.code).toBe('RATE_LIMIT_EXCEEDED');
   });
 
-  it('calls Google Gemini REST API with x-goog-api-key header when GEMINI_API_KEY is configured', async () => {
-    vi.stubEnv('GEMINI_API_KEY', 'test-gemini-key');
-    vi.stubEnv('GEMINI_MODEL', 'gemini-2.5-flash');
+  const nvidiaPayload = {
+    title: 'Solar System Quiz',
+    instruction: 'Choose the best answer.',
+    content: {
+      schemaType: 'QUESTION_SET',
+      items: [
+        {
+          id: 'q1',
+          prompt: { text: 'Which planet is closest to the Sun?' },
+          options: [
+            { id: 'o1', text: 'Mercury', isCorrect: true },
+            { id: 'o2', text: 'Mars', isCorrect: false },
+          ],
+        },
+      ],
+    },
+  };
 
-    const geminiPayload = {
-      title: 'Solar System Quiz',
-      instruction: 'Choose the best answer.',
-      content: {
-        schemaType: 'QUESTION_SET',
-        items: [
-          {
-            id: 'q1',
-            prompt: { text: 'Which planet is closest to the Sun?' },
-            options: [
-              { id: 'o1', text: 'Mercury', isCorrect: true },
-              { id: 'o2', text: 'Mars', isCorrect: false },
-            ],
-          },
-        ],
-      },
-    };
-
-    const fetchMock = vi.fn().mockResolvedValue({
+  const nvidiaResponse = (content: string) =>
+    vi.fn().mockResolvedValue({
       ok: true,
       status: 200,
-      json: async () => ({
-        candidates: [
-          {
-            content: {
-              parts: [{ text: JSON.stringify(geminiPayload) }],
-            },
-          },
-        ],
-      }),
+      json: async () => ({ choices: [{ message: { content } }] }),
     });
+
+  const solarInput = {
+    topic: 'Solar System',
+    ageGroup: 'Grade 5',
+    language: 'en',
+    count: 3,
+    templateKey: 'quiz',
+  };
+
+  it('calls NVIDIA chat completions with Bearer auth when NVIDIA_API_KEY is configured', async () => {
+    vi.stubEnv('NVIDIA_API_KEY', 'test-nvidia-key');
+    const fetchMock = nvidiaResponse(JSON.stringify(nvidiaPayload));
     vi.stubGlobal('fetch', fetchMock);
 
-    const draft = await generateActivityDraft({
-      topic: 'Solar System',
-      ageGroup: 'Grade 5',
-      language: 'en',
-      count: 3,
-      templateKey: 'quiz',
-    });
+    const draft = await generateActivityDraft(solarInput);
 
-    expect(draft.source).toBe('gemini');
+    expect(draft.source).toBe('nvidia');
     expect(draft.title).toBe('Solar System Quiz');
-    expect(fetchMock).toHaveBeenCalledWith(
-      'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent',
-      expect.objectContaining({
-        method: 'POST',
-        headers: expect.objectContaining({
-          'x-goog-api-key': 'test-gemini-key',
-        }),
-      })
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    const [url, init] = fetchMock.mock.calls[0] as [string, RequestInit];
+    expect(url).toBe('https://integrate.api.nvidia.com/v1/chat/completions');
+    expect(init.method).toBe('POST');
+    expect(init.headers).toMatchObject({
+      Authorization: 'Bearer test-nvidia-key',
+    });
+    const sentBody = JSON.parse(String(init.body)) as {
+      model: string;
+      stream: boolean;
+      chat_template_kwargs: { enable_thinking: boolean };
+    };
+    expect(sentBody.model).toBe('nvidia/nemotron-3.5-bolt-e4b');
+    expect(sentBody.stream).toBe(false);
+    expect(sentBody.chat_template_kwargs.enable_thinking).toBe(true);
+    vi.unstubAllGlobals();
+  });
+
+  it('strips <think> reasoning blocks and code fences from NVIDIA output', async () => {
+    vi.stubEnv('NVIDIA_API_KEY', 'test-nvidia-key');
+    const wrapped = `<think>Let me plan the quiz...</think>\n\`\`\`json\n${JSON.stringify(nvidiaPayload)}\n\`\`\``;
+    vi.stubGlobal('fetch', nvidiaResponse(wrapped));
+
+    const draft = await generateActivityDraft(solarInput);
+
+    expect(draft.source).toBe('nvidia');
+    expect(draft.schemaType).toBe('QUESTION_SET');
+    vi.unstubAllGlobals();
+  });
+
+  it('maps NVIDIA upstream failures to a 502 AI_UPSTREAM_ERROR without leaking the key', async () => {
+    vi.stubEnv('NVIDIA_API_KEY', 'test-nvidia-key');
+    vi.stubGlobal(
+      'fetch',
+      vi.fn().mockResolvedValue({ ok: false, status: 500, json: async () => ({}) })
     );
+
+    await expect(generateActivityDraft(solarInput)).rejects.toMatchObject({
+      code: 'AI_UPSTREAM_ERROR',
+      status: 502,
+      message: expect.not.stringContaining('test-nvidia-key'),
+    });
+    vi.unstubAllGlobals();
+  });
+
+  it('rejects NVIDIA output whose schemaType does not match the template', async () => {
+    vi.stubEnv('NVIDIA_API_KEY', 'test-nvidia-key');
+    const mismatched = {
+      ...nvidiaPayload,
+      content: {
+        schemaType: 'PAIR_SET',
+        items: [{ id: 'p1', left: { text: 'A' }, right: { text: 'B' } }],
+      },
+    };
+    vi.stubGlobal('fetch', nvidiaResponse(JSON.stringify(mismatched)));
+
+    await expect(generateActivityDraft(solarInput)).rejects.toMatchObject({
+      code: 'AI_INVALID_OUTPUT',
+      status: 502,
+    });
     vi.unstubAllGlobals();
   });
 });

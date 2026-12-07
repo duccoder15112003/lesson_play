@@ -38,7 +38,7 @@ export interface AiDraftPreview {
   title: string;
   instruction: string;
   content: ContentJSON;
-  source: 'mock' | 'gemini';
+  source: 'mock' | 'nvidia';
   templateKey: TemplateKey;
 }
 
@@ -338,8 +338,8 @@ export function AiGenerateModal({
                   {preview.title}
                 </p>
                 <Badge variant="promo">
-                  {preview.source === 'gemini'
-                    ? t('sourceGemini')
+                  {preview.source === 'nvidia'
+                    ? t('sourceNvidia')
                     : t('sourceMock')}
                 </Badge>
               </div>

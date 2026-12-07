@@ -22,8 +22,8 @@ LessonPlay enables teachers to create interactive classroom activities once and 
   - Pure compatibility & lossless/safe adaptation engine (`src/features/templates/compatibility.ts`, `src/features/templates/adapters/`) supporting one-click template switching and `Set as default`.
 - **Interactive GameShell & Audio:**
   - Shared `GameShell` state machine (`Loading -> Start -> Playing -> End`) inside a 16:9 stage (`958x556` desktop, full-bleed mobile), `next/dynamic` template loading, Settings engine (timer, pace, mastery, tab-blur anti-cheat, layouts, lives), 3 Visual styles (`Classic`, `Clouds`, `Underwater`), `Default` / Vietnamese-safe `Primary` (`Andika`) fonts, keyboard/tap alternatives for all drag-and-drop interactions, and Web Audio API synthesized SFX (`src/lib/audio/synth.ts`).
-- **AI Activity Generator (`@anthropic-ai/sdk`):**
-  - `POST /api/v1/ai/generate` (Standard+ gated, rate-limited) supports topic/age/language/template prompts or TXT/PDF/DOCX uploads (<= 4 MB, sanitized as untrusted data) using Claude (`ANTHROPIC_MODEL`, default `claude-sonnet-5-5`) with Zod-enforced JSON output and an automatic deterministic bilingual mock fallback when `ANTHROPIC_API_KEY` is unset.
+- **AI Activity Generator (NVIDIA NIM, OpenAI-compatible):**
+  - `POST /api/v1/ai/generate` (Standard+ gated, rate-limited) supports topic/age/language/template prompts or TXT/PDF/DOCX uploads (<= 4 MB, sanitized as untrusted data) using NVIDIA (`NVIDIA_MODEL`, default `nvidia/nemotron-3.5-bolt-e4b`, endpoint `NVIDIA_API_URL`) with Zod-enforced JSON output (reasoning `<think>` blocks are stripped) and an automatic deterministic bilingual mock fallback when `NVIDIA_API_KEY` is unset.
 - **Analytics & Printable Worksheets:**
   - `recharts` score distribution chart, per-question accuracy, per-student results, CSV export, QR code sharing (`qrcode`), oEmbed 1.0 (`/api/oembed`), `/embed/[id]`, and `@media print` worksheets (`/resource/[id]/print`).
 - **Testing & Quality Gates:**

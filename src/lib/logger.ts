@@ -14,8 +14,8 @@ const REDACTED_KEYS = new Set([
   'servicerolekey',
   'email',
   'supabase_service_role_key',
-  'anthropic_api_key',
   'gemini_api_key',
+  'nvidia_api_key',
 ]);
 
 function sanitizeValue(value: unknown, depth = 0): unknown {

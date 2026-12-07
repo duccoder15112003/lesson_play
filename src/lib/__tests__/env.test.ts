@@ -15,14 +15,15 @@ describe('env configuration helpers', () => {
     vi.unstubAllEnvs();
   });
 
-  it('falls back safely when Supabase and Gemini env vars are unset', () => {
+  it('falls back safely when Supabase and NVIDIA env vars are unset', () => {
     vi.stubEnv('NEXT_PUBLIC_APP_URL', '');
     vi.stubEnv('NEXT_PUBLIC_SUPABASE_URL', '');
     vi.stubEnv('NEXT_PUBLIC_SUPABASE_ANON_KEY', '');
     vi.stubEnv('NEXT_PUBLIC_DEMO_MODE', '');
     vi.stubEnv('SUPABASE_SERVICE_ROLE_KEY', '');
-    vi.stubEnv('GEMINI_API_KEY', '');
-    vi.stubEnv('GEMINI_MODEL', '');
+    vi.stubEnv('NVIDIA_API_KEY', '');
+    vi.stubEnv('NVIDIA_MODEL', '');
+    vi.stubEnv('NVIDIA_API_URL', '');
 
     const pub = getPublicEnv();
     expect(pub.appUrl).toBe('http://localhost:3000');
@@ -35,8 +36,11 @@ describe('env configuration helpers', () => {
 
     const srv = getServerEnv();
     expect(srv.supabaseServiceRoleKey).toBeUndefined();
-    expect(srv.geminiApiKey).toBeUndefined();
-    expect(srv.geminiModel).toBe('gemini-2.5-flash');
+    expect(srv.nvidiaApiKey).toBeUndefined();
+    expect(srv.nvidiaModel).toBe('nvidia/nemotron-3.5-bolt-e4b');
+    expect(srv.nvidiaApiUrl).toBe(
+      'https://integrate.api.nvidia.com/v1/chat/completions'
+    );
   });
 
   it('detects configured Supabase and demo mode accurately', () => {

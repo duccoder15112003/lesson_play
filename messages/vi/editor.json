@@ -141,7 +141,7 @@
     "generating": "Đang phân tích & tạo nội dung...",
     "previewTitle": "Xem trước nội dung AI đã tạo",
     "sourceMock": "Chế độ tạo mẫu thông minh (Offline/Demo)",
-    "sourceGemini": "Đã tạo bằng Gemini AI",
+    "sourceNvidia": "Đã tạo bằng NVIDIA AI",
     "applyCta": "Áp dụng vào trình soạn thảo",
     "regenerateCta": "Tạo lại",
     "cancel": "Đóng",
