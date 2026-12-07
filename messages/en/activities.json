@@ -1,0 +1,118 @@
+{
+  "title": "My Activities",
+  "subtitle": "Organize your interactive lessons, folders, and saved community resources.",
+  "createActivity": "Create Activity",
+  "newFolder": "New Folder",
+  "searchPlaceholder": "Search my activities...",
+  "clearSearch": "Clear search",
+  "authGate": {
+    "title": "Log in to manage your activities",
+    "description": "Sign in or create a free Basic account to organize folders, publish activities, and assign lessons to students.",
+    "loginCta": "Log In",
+    "signupCta": "Sign Up For Free"
+  },
+  "filters": {
+    "all": "All",
+    "private": "Private",
+    "public": "Public",
+    "saved": "Saved"
+  },
+  "folders": {
+    "heading": "Folders",
+    "allFolders": "All Folders",
+    "unfiled": "Unfiled",
+    "mobileLabel": "Folder",
+    "renameAction": "Rename folder {name}",
+    "deleteAction": "Delete folder {name}",
+    "createTitle": "Create New Folder",
+    "createDescription": "Organize your activities by class, unit, or subject.",
+    "renameTitle": "Rename Folder",
+    "renameDescription": "Enter a new name for this folder.",
+    "nameLabel": "Folder name",
+    "namePlaceholder": "e.g. Grade 4 English",
+    "parentLabel": "Parent folder (optional)",
+    "noParent": "Top level",
+    "createSubmit": "Create Folder",
+    "renameSubmit": "Save Name",
+    "deleteTitle": "Delete folder?",
+    "deleteDescription": "Deleting \"{name}\" will move its activities back to All Folders without deleting any activities.",
+    "deleteConfirm": "Delete Folder",
+    "emptyFolder": "No activities in this folder yet."
+  },
+  "quota": {
+    "planLabel": "Basic Plan",
+    "used": "{count} / {limit} activities used",
+    "reachedHint": "Activity limit reached. Upgrade to Standard for unlimited activities.",
+    "upgrade": "Upgrade"
+  },
+  "visibility": {
+    "private": "Private",
+    "public": "Public",
+    "unlisted": "Unlisted",
+    "savedBadge": "Saved"
+  },
+  "card": {
+    "menuLabel": "Actions for {title}",
+    "byAuthor": "by {author}",
+    "plays": "{count} plays"
+  },
+  "menu": {
+    "editContent": "Edit content",
+    "rename": "Rename",
+    "duplicate": "Duplicate",
+    "moveToFolder": "Move to folder",
+    "shareOrMakePublic": "Share / Make Public",
+    "manageVisibility": "Visibility & tags",
+    "setAssignment": "Set Assignment",
+    "embed": "Embed",
+    "delete": "Delete"
+  },
+  "dialogs": {
+    "cancel": "Cancel",
+    "saving": "Saving...",
+    "renameTitle": "Rename Activity",
+    "renameDescription": "Update the title of this activity.",
+    "titleLabel": "Activity title",
+    "titlePlaceholder": "Enter activity title...",
+    "renameSubmit": "Save Title",
+    "moveTitle": "Move to Folder",
+    "moveDescription": "Choose a destination folder for \"{title}\".",
+    "folderLabel": "Destination folder",
+    "moveSubmit": "Move Activity",
+    "deleteTitle": "Delete activity?",
+    "deleteDescription": "Are you sure you want to delete \"{title}\"? This action cannot be undone.",
+    "deleteConfirm": "Delete Activity",
+    "deleting": "Deleting..."
+  },
+  "makePublic": {
+    "title": "Share / Make Public",
+    "description": "Control visibility for \"{title}\". Publishing to the Community requires at least 1 Age, Subject, or Topic tag.",
+    "currentStatus": "Current status",
+    "tagsTitle": "Select tags (at least 1 required for Public)",
+    "tagsRequiredError": "Select at least 1 tag from Age, Subject, or Topic before making this activity public.",
+    "categories": {
+      "age": "Age",
+      "subject": "Subject",
+      "topic": "Topic"
+    },
+    "selectedCount": "{count} selected",
+    "publishCta": "Make Public",
+    "updateTagsCta": "Save Public Tags",
+    "makePrivateCta": "Make Private",
+    "openShareModal": "Copy Link, QR & Social Share",
+    "close": "Close"
+  },
+  "states": {
+    "loading": "Loading your activities...",
+    "errorTitle": "Unable to complete action",
+    "retry": "Try again",
+    "emptyTitle": "No activities found",
+    "emptyAll": "You haven't created any activities yet. Pick a template to build your first interactive lesson.",
+    "emptyFiltered": "No activities match the selected folder, filter, or search query.",
+    "emptySaved": "You haven't saved any community activities yet. Explore the Community library and bookmark favorites.",
+    "browseCommunity": "Browse Community",
+    "clearFilters": "Clear filters",
+    "duplicating": "Duplicating...",
+    "resultsCount": "{count} activities"
+  }
+}

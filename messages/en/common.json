@@ -1,0 +1,937 @@
+{
+  "brandName": "LessonPlay",
+  "tagline": "Create better lessons quicker",
+  "brand": {
+    "name": "LessonPlay",
+    "tagline": "Create better lessons quicker",
+    "heroHeadline": "More teaching, less prep."
+  },
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "community": "Community",
+    "pricePlans": "Price Plans",
+    "create": "Create Activity",
+    "myActivities": "My Activities",
+    "myResults": "My Results",
+    "login": "Log In",
+    "signup": "Sign Up For Free",
+    "accountSettings": "Account Settings",
+    "signOut": "Sign out",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "language": "Language",
+    "moreLanguages": "45 supported languages",
+    "activeLanguageNote": "Full UI is available in English and Tiếng Việt; regional classroom languages apply to activity content.",
+    "contact": "About & Contact",
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy",
+    "demoModeBadge": "Demo Mode"
+  },
+  "hero": {
+    "title": "More teaching, less prep.",
+    "cta": "Sign Up To Start Creating"
+  },
+  "status": {
+    "loading": "Loading...",
+    "error": "Something went wrong. Please try again.",
+    "retry": "Try again"
+  },
+  "promoBanner": {
+    "badge": "Classroom Offer",
+    "text": "Save 10% when upgrading to Standard or Pro for the new term!",
+    "cta": "Claim my discount",
+    "dismiss": "Dismiss promotional banner"
+  },
+  "cookieConsent": {
+    "title": "Cookie & Privacy Preferences",
+    "description": "LessonPlay uses essential cookies for sign-in sessions and language preferences. You can customize optional analytics cookies anytime.",
+    "reject": "Reject",
+    "accept": "Accept",
+    "preferences": "Preferences",
+    "modalTitle": "Cookie Privacy Settings",
+    "modalDesc": "Manage which cookie categories you allow on LessonPlay.",
+    "essentialTitle": "Essential Cookies (Always active)",
+    "essentialDesc": "Required for authentication sessions, security, and interface language.",
+    "functionalTitle": "Classroom Preference Cookies",
+    "functionalDesc": "Remember audio mute state, recent filters, and dismissed banners.",
+    "analyticsTitle": "Product Performance Cookies",
+    "analyticsDesc": "Help us measure anonymous page performance without tracking students.",
+    "savePreferences": "Save preferences"
+  },
+  "footer": {
+    "sitemapTitle": "Platform",
+    "companyTitle": "Resources & Legal",
+    "aboutLink": "About LessonPlay",
+    "featuresLink": "Features",
+    "communityLink": "Community Library",
+    "pricePlansLink": "Individual Plans",
+    "schoolPlansLink": "School Plans",
+    "cookiePolicy": "Cookie Policy",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms Of Use",
+    "coppaLabel": "iKeepSafe COPPA Compliant",
+    "ferpaLabel": "FERPA Compliant",
+    "languagesTitle": "Classroom Languages (45 languages)",
+    "copyright": "© 2026 LessonPlay. All rights reserved."
+  },
+  "gating": {
+    "proactive": {
+      "badge": "For Teachers",
+      "title": "Create interactive activities in under 1 minute",
+      "description": "You can try this activity right now as a guest, or create a free Basic account to build your own games and assign them to students.",
+      "benefits": [
+        "12 interactive Standard templates included free",
+        "One-click template switching and visual themes",
+        "Student assignments with zero student sign-up required"
+      ],
+      "signupCta": "Sign Up For Free",
+      "loginCta": "Log In",
+      "continueGuest": "Dismiss and keep playing"
+    },
+    "loginRequired": {
+      "title": "Log in to continue",
+      "description": "Sign in or create a free LessonPlay account to save activities, edit copies, customize visual styles, and share with students.",
+      "defaultActionLabel": "unlock this action",
+      "loginCta": "Log In",
+      "signupCta": "Sign up for free Basic account",
+      "cancel": "Maybe later"
+    },
+    "subscriptionRequired": {
+      "badge": "Standard / Pro Feature",
+      "title": "Upgrade to unlock every teacher tool",
+      "description": "Standard and Pro plans save hours of lesson preparation with unlimited activities, AI generation, and printable worksheets.",
+      "benefits": [
+        "Unlimited interactive activities",
+        "Full search across the community library",
+        "Generate With AI from topics or PDF/DOCX files",
+        "Print any supported activity & download PDFs",
+        "Full activity settings: countdown timer, lives, anti-cheat blur"
+      ],
+      "subscribeCta": "Subscribe to LessonPlay",
+      "haveAccountLogin": "Already have an account? Log in",
+      "cancel": "Close"
+    }
+  },
+  "home": {
+    "heroBullets": [
+      "Create custom activities in 1 minute — manually or with AI",
+      "Explore bilingual teacher-made resources ready for your classroom",
+      "Switch between 12+ interactive formats and printable worksheets in one click"
+    ],
+    "previewCaption": "Create activities like these",
+    "previewSampleTitle": "Clouds Quiz — What's the weather like?",
+    "previewQuestion": "What's the weather like?",
+    "previewQuestionSub": "Trời hôm nay thế nào?",
+    "previewCorrectFeedback": "Correct! It is sunny with soft clouds.",
+    "previewWrongFeedback": "Try again! Look at the bright sun above.",
+    "previewOptions": [
+      { "id": "sunny", "label": "Sunny (Trời nắng)", "isCorrect": true },
+      { "id": "rainy", "label": "Rainy (Trời mưa)", "isCorrect": false },
+      { "id": "snowy", "label": "Snowy (Có tuyết)", "isCorrect": false },
+      { "id": "stormy", "label": "Stormy (Có bão)", "isCorrect": false }
+    ],
+    "stepsTitle": "Easy as 1-2-3",
+    "stepsSubtitle": "No design skills needed. Enter your teaching content once and deliver it in multiple ways.",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Pick a template.",
+        "description": "Choose from quizzes, match ups, flashcards, spinning wheels, or sorting games."
+      },
+      {
+        "number": "2",
+        "title": "Enter your content.",
+        "description": "Type your words or questions, or generate a draft with AI from any lesson document, then click Done."
+      },
+      {
+        "number": "3",
+        "title": "Play your activity on any device, or print it.",
+        "description": "Present on your interactive whiteboard, assign to student devices, or print an A4 worksheet."
+      }
+    ],
+    "benefitsTitle": "Built to save you time",
+    "benefitsSubtitle": "Everything teachers need to turn static lesson notes into active classroom participation.",
+    "benefits": [
+      {
+        "key": "ai",
+        "title": "Create in 1 minute + AI",
+        "description": "Build structured activities fast from a short prompt or uploaded TXT/PDF/DOCX notes."
+      },
+      {
+        "key": "templates",
+        "title": "12 interactive activity types",
+        "description": "12 ready-to-play interactive classroom templates, completely free for everyone."
+      },
+      {
+        "key": "community",
+        "title": "Ready-to-use activities",
+        "description": "Browse bilingual teacher-made lessons and fork a copy to adapt for your students."
+      },
+      {
+        "key": "printables",
+        "title": "Print any activity",
+        "description": "Turn interactive sets into clean A4 worksheets with learner-friendly fonts and multi-copy layouts."
+      },
+      {
+        "key": "teach",
+        "title": "Teach your way",
+        "description": "Switch seamlessly between templates in one click without re-typing your content."
+      },
+      {
+        "key": "customize",
+        "title": "Customize as you like",
+        "description": "Pick Classic, Clouds, or Underwater themes, primary learner fonts, timers, and scoring rules."
+      }
+    ],
+    "explorePlansCta": "Explore Plans",
+    "templatesTitle": "Find out about our templates",
+    "templatesSubtitle": "Explore all 12 Standard templates with classroom examples, pedagogical use-cases, and FAQs."
+  },
+  "features": {
+    "badge": "Platform Capabilities",
+    "title": "Everything you need for engaging interactive lessons",
+    "subtitle": "Explore the 8 core capabilities that help LessonPlay teachers cut prep time and boost participation.",
+    "quickNavLabel": "Jump to section",
+    "ctaBannerTitle": "Ready to create your first activity?",
+    "ctaBannerDesc": "Start free with 12 Standard interactive templates — no credit card required.",
+    "ctaBannerButton": "Sign Up For Free",
+    "sections": [
+      {
+        "id": "interactives-printables",
+        "navLabel": "Interactives & printables",
+        "title": "Interactives and printables",
+        "description": "Create one activity that runs smoothly on whiteboards, tablets, and phones—and turns into a formatted A4 printable worksheet whenever you need paper.",
+        "highlights": [
+          "Choose 1, 2, or 4 copies per A4 page to save paper",
+          "Supports beginner-friendly Primary (Andika) letterforms",
+          "Print directly or save as PDF from your browser"
+        ],
+        "faqs": [
+          {
+            "q": "Which templates support printable worksheets?",
+            "a": "Most Standard templates—including Quiz, Match up, Flash cards, Group sort, Complete the sentence, Unjumble, and Anagram—generate print-ready worksheets."
+          },
+          {
+            "q": "Do I need a paid plan to print worksheets?",
+            "a": "Unlimited worksheet printing and PDF export are completely free for everyone."
+          }
+        ]
+      },
+      {
+        "id": "create-templates",
+        "navLabel": "Create using templates",
+        "title": "Create using templates",
+        "description": "Skip manual slide formatting. Pick a classroom template, enter your questions or word pairs, and LessonPlay compiles the interactive stage automatically.",
+        "highlights": [
+          "12 Standard templates available from the free Basic plan",
+          "Built-in drag-and-drop plus keyboard and tap-to-place accessibility",
+          "Optional Generate With AI drafts activities from topics or documents"
+        ],
+        "faqs": [
+          {
+            "q": "How many activities can I create on the free Basic plan?",
+            "a": "Every account can create unlimited activities using all 12 interactive templates for free."
+          }
+        ]
+      },
+      {
+        "id": "switching-template",
+        "navLabel": "Switching template",
+        "title": "Switching template in one click",
+        "description": "LessonPlay separates your teaching content from the game layout, evaluating schema compatibility so you can switch formats instantly.",
+        "highlights": [
+          "Original content is preserved safely when previewing templates",
+          "Turn a Quiz into Gameshow quiz, Open the box, or Spin the wheel",
+          "Owners can persist their preferred layout with Set as default"
+        ],
+        "faqs": [
+          {
+            "q": "Will switching templates erase any of my questions?",
+            "a": "Never. Switching templates adapts your content ephemerally in memory unless you explicitly edit it."
+          }
+        ]
+      },
+      {
+        "id": "edit-any-activity",
+        "navLabel": "Edit any activity",
+        "title": "Edit any public activity",
+        "description": "Found a great community resource that needs two tweaks for your class? Click Edit Content to fork an editable copy straight into your workspace.",
+        "highlights": [
+          "Creates a private fork without changing the original author's work",
+          "Reorder items with drag-and-drop or keyboard Up/Down controls",
+          "Attach safe classroom images and audio clips"
+        ],
+        "faqs": [
+          {
+            "q": "Does editing someone else's activity affect their copy?",
+            "a": "No. LessonPlay forks a separate copy into your My Activities library."
+          }
+        ]
+      },
+      {
+        "id": "visual-styles",
+        "navLabel": "Visual styles & options",
+        "title": "Visual styles and options",
+        "description": "Transform the stage atmosphere with Classic, Clouds, or Underwater themes alongside timers, lives, shuffling, and anti-cheating controls.",
+        "highlights": [
+          "3 animated SVG visual styles with synthesized Web Audio sound effects",
+          "Count-up or count-down timers, shuffled questions, and option labels",
+          "Blur screen automatically if a student leaves the tab"
+        ],
+        "faqs": [
+          {
+            "q": "How does the mobile player stay clutter-free?",
+            "a": "On mobile screens, the stage expands full-width and hides visual style pickers so learners focus on gameplay."
+          }
+        ]
+      },
+      {
+        "id": "student-assignments",
+        "navLabel": "Student assignments",
+        "title": "Student assignments & analytics",
+        "description": "Generate an assignment code in seconds. Students open the link, enter a name or join anonymously, and submit results without creating accounts.",
+        "highlights": [
+          "COPPA/FERPA privacy: zero student emails or PII collected",
+          "Per-question accuracy breakdown, score distribution charts, and KPIs",
+          "CSV export and live Supabase Realtime leaderboard updates"
+        ],
+        "faqs": [
+          {
+            "q": "Do students need an account to complete an assignment?",
+            "a": "No. Students simply open the assignment URL or code and start playing right away."
+          }
+        ]
+      },
+      {
+        "id": "sharing-teachers",
+        "navLabel": "Sharing with teachers",
+        "title": "Sharing with teachers",
+        "description": "Publish activities to the community with age, subject, and topic tags, or share privately via direct link, QR code, or Google Classroom.",
+        "highlights": [
+          "All new activities start Private by default",
+          "Structured Age, Subject, and Topic tags help peers discover lessons",
+          "Instant QR code generation for classroom projection"
+        ],
+        "faqs": [
+          {
+            "q": "Can I keep my activities completely private?",
+            "a": "Yes. New activities default to Private so only you can view or assign them."
+          }
+        ]
+      },
+      {
+        "id": "embedding-website",
+        "navLabel": "Embedding on a website",
+        "title": "Embedding on a website or LMS",
+        "description": "Place interactive activities directly inside Moodle, Canvas, Google Sites, or school blogs using IFrame, Thumbnail, or Small icon snippets.",
+        "highlights": [
+          "Three embed formats: IFrame, Thumbnail, and Small icon",
+          "Standard oEmbed API endpoint for automatic CMS previews",
+          "Supports embedding an assignment code to collect student scores"
+        ],
+        "faqs": [
+          {
+            "q": "Can embedded IFrames enter fullscreen?",
+            "a": "Yes. Embedded players include fullscreen support inside your LMS or blog."
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "badge": "About LessonPlay",
+    "title": "Interactive classroom tools built for modern educators",
+    "subtitle": "LessonPlay helps teachers turn lesson concepts into playful, accessible, and privacy-safe learning experiences in minutes.",
+    "metricsTitle": "Platform Capabilities",
+    "metrics": [
+      { "value": "12", "label": "Free interactive templates" },
+      { "value": "20", "label": "A4 printable worksheet formats" },
+      { "value": "45", "label": "Supported classroom languages" },
+      { "value": "100%", "label": "Zero student PII collected in assignments" }
+    ],
+    "philosophyTitle": "Content–Template Separation",
+    "philosophyBody": "Instead of forcing teachers to re-enter questions for every single game, LessonPlay stores structured learning content separately from templates. Author once and deliver as a Quiz, Match up, Spin the wheel, Flash cards, or a printable sheet.",
+    "complianceTitle": "Student Privacy & Compliance",
+    "complianceBody": "Students completing assignments never create accounts or submit email addresses. Data boundaries enforce strict teacher ownership and align with COPPA and FERPA privacy principles.",
+    "ctaTitle": "Start creating with LessonPlay today",
+    "ctaPrimary": "Sign Up For Free",
+    "ctaSecondary": "Explore Community"
+  },
+  "templateSeo": {
+    "badge": "Free Interactive Template",
+    "createCta": "Create a {name}",
+    "examplesTitle": "Examples from other teachers",
+    "examplesSubtitle": "Play ready-made community activities built with {name} and adapt them for your students.",
+    "showAllExamples": "Show all examples",
+    "howItWorksTitle": "How it works",
+    "howItWorksSteps": [
+      {
+        "title": "Pick {name}",
+        "description": "Open the creator studio and choose {name} from the 12 free Standard templates."
+      },
+      {
+        "title": "Enter content or Generate With AI",
+        "description": "Type your items directly or let AI draft structured content from a topic or PDF/DOCX file."
+      },
+      {
+        "title": "Preview & switch formats",
+        "description": "Test on the 16:9 stage, pick a visual style, or switch to another compatible template."
+      },
+      {
+        "title": "Share, embed, or print",
+        "description": "Copy a link, display a QR code, embed in your LMS, or print an A4 worksheet."
+      },
+      {
+        "title": "Assign & review results",
+        "description": "Launch a student assignment code and inspect per-question analytics in My Results."
+      }
+    ],
+    "useCasesTitle": "When should teachers use {name}?",
+    "comparisonTitle": "Benefits table",
+    "comparisonHeaders": {
+      "feature": "Feature",
+      "lessonplay": "LessonPlay",
+      "alternative": "Generic slide tools"
+    },
+    "comparisonRows": [
+      {
+        "feature": "One-click switching to other game templates",
+        "lessonplay": "Automatic lossless adaptation",
+        "alternative": "Must rebuild from scratch"
+      },
+      {
+        "feature": "AI draft generation from documents",
+        "lessonplay": "Schema-validated JSON output",
+        "alternative": "Manual copy and paste"
+      },
+      {
+        "feature": "Drag-and-drop + keyboard + tap support",
+        "lessonplay": "Full WCAG 2.2 AA accessibility",
+        "alternative": "Often mouse-only"
+      },
+      {
+        "feature": "Instant A4 printable worksheet",
+        "lessonplay": "Built-in print & Primary font options",
+        "alternative": "Requires separate doc layout"
+      },
+      {
+        "feature": "Student participation without login",
+        "lessonplay": "Direct link or 8-char code",
+        "alternative": "Requires student accounts"
+      },
+      {
+        "feature": "Per-question accuracy breakdown",
+        "lessonplay": "Charts & CSV export included",
+        "alternative": "Manual grading required"
+      },
+      {
+        "feature": "Classroom visual themes & SFX",
+        "lessonplay": "Classic, Clouds, Underwater + Web Audio",
+        "alternative": "Static slides or external files"
+      },
+      {
+        "feature": "Embed in Moodle, Canvas, or Google Sites",
+        "lessonplay": "IFrame & oEmbed ready",
+        "alternative": "Limited interactive embed"
+      },
+      {
+        "feature": "Bilingual Vietnamese & English support",
+        "lessonplay": "Full NFC Unicode diacritics",
+        "alternative": "Inconsistent font rendering"
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "relatedTitle": "Related templates",
+    "supportsPrintable": "Printable worksheet supported",
+    "noPrintable": "Interactive classroom tool",
+    "supportsAssignment": "Scored assignments supported",
+    "noAssignment": "Open-ended classroom presentation",
+    "templates": {
+      "match-up": {
+        "heroSummary": "Help learners connect keywords with definitions, translations, or concepts through intuitive drag-and-drop, tap-to-place, and keyboard controls.",
+        "useCases": [
+          { "title": "Bilingual vocabulary warm-ups", "description": "Pair English terms with Vietnamese meanings at the start or end of class." },
+          { "title": "Science concepts & functions", "description": "Match organs, forces, or lab tools to their exact definitions." },
+          { "title": "History timelines", "description": "Connect key dates with historical milestones." },
+          { "title": "Math expressions & answers", "description": "Link equations or geometry properties to their values." },
+          { "title": "Whiteboard pair work", "description": "Invite students to the board to match items collaboratively." }
+        ],
+        "faqs": [
+          { "q": "What is the minimum number of pairs for Match up?", "a": "You need at least 2 keyword-and-definition pairs to create a Match up activity." },
+          { "q": "Can students play Match up on phones without dragging?", "a": "Yes. Students can tap an item and tap its target slot, or use keyboard navigation." },
+          { "q": "Can I switch Match up into Flash cards?", "a": "Yes. Use the Switch template sidebar to turn your pairs into Flash cards, Find the match, or Quiz." },
+          { "q": "Are student scores recorded automatically?", "a": "Yes. Assignments score every matched pair and record completion time." },
+          { "q": "Can students retry incorrect matches?", "a": "Teachers can configure retry and show-answers behavior in Activity settings." },
+          { "q": "Does Match up support printable worksheets?", "a": "Yes. It generates a clean two-column matching sheet ready for A4 printing." },
+          { "q": "How many pairs work best on one screen?", "a": "We recommend 4 to 12 pairs per activity for fast scanning." },
+          { "q": "Can I attach images to items?", "a": "Yes. Upload PNG, JPEG, WebP, or GIF images in the editor." },
+          { "q": "How does Match up differ from Find the match?", "a": "Match up shows all slots together for dragging, while Find the match presents one prompt at a time to eliminate answers." },
+          { "q": "Is Match up free on the Basic plan?", "a": "Yes. Match up is included in the 12 free Standard templates." }
+        ]
+      },
+      "quiz": {
+        "heroSummary": "A crisp multiple choice quiz supporting 2 to 6 options per question, instant feedback, and effortless switching into Gameshow quiz or Open the box.",
+        "useCases": [
+          { "title": "5-minute bell-ringer checks", "description": "Review yesterday's key concept before starting a new topic." },
+          { "title": "End-of-unit mastery review", "description": "Spot weak areas using per-question accuracy reports." },
+          { "title": "Self-paced homework assignments", "description": "Share a link with optional answer reveal at the end." },
+          { "title": "Grammar & reading comprehension", "description": "Test sentence structure and main ideas quickly." },
+          { "title": "Exit tickets", "description": "Identify which question stumped the class before dismissal." }
+        ],
+        "faqs": [
+          { "q": "How many answer options can each Quiz question have?", "a": "Each question supports between 2 and 6 answer options." },
+          { "q": "Can I display A, B, C labels on answers?", "a": "Yes. Toggle Letters on answers in Activity settings." },
+          { "q": "How do anti-cheating options work?", "a": "Enable shuffled question order, shuffled options, and tab-leave screen blur." },
+          { "q": "Can I switch a Quiz to Gameshow quiz?", "a": "Yes, both use the same QUESTION_SET schema so switching takes one click." },
+          { "q": "Can I limit student lives?", "a": "Yes. Standard and Pro plans unlock the Lives slider (1 to 5 or Unlimited)." },
+          { "q": "Does Quiz support countdown timers?", "a": "Yes. Choose None, Count up, or Count down in Activity settings." },
+          { "q": "Can students see correct answers at the end?", "a": "Yes, when Show answers at end is enabled." },
+          { "q": "Can AI generate a Quiz from my lesson notes?", "a": "Yes. Standard and Pro users can generate drafts from prompts or TXT/PDF/DOCX files." },
+          { "q": "Can I print a Quiz as a worksheet?", "a": "Yes, with 1, 2, or 4 copies per page." },
+          { "q": "What is the minimum number of questions?", "a": "Only 1 question is required, though 5–15 questions work best." }
+        ]
+      },
+      "flash-cards": {
+        "heroSummary": "Two-sided interactive cards with prompts on the front and answers on the back for spaced recall, classroom drilling, and self-study.",
+        "useCases": [
+          { "title": "Foreign language vocabulary", "description": "Display a new word or picture on front and translation on back." },
+          { "title": "STEM formulas & symbols", "description": "Quick active recall before midterms and finals." },
+          { "title": "History dates & geography facts", "description": "Flip through key places, capitals, and milestones." },
+          { "title": "Early literacy phonics", "description": "Pair with the Primary (Andika) single-story learner font." },
+          { "title": "Whole-class choral response", "description": "Project cards and flip to verify class answers together." }
+        ],
+        "faqs": [
+          { "q": "Can Flash cards be flipped with a keyboard?", "a": "Yes. Press Space or Enter to flip and use navigation arrows to step through." },
+          { "q": "Does Flash cards have a scored leaderboard?", "a": "Flash cards are designed for self-paced review; switch to Quiz or Match up for scored leaderboards." },
+          { "q": "Can I convert a Match up into Flash cards?", "a": "Yes. Pairs, questions, and item lists adapt cleanly into Flash cards." },
+          { "q": "Can I print cut-out flashcards?", "a": "Yes. Printable mode arranges cards neatly for A4 cutting." },
+          { "q": "Can cards be shuffled?", "a": "Yes, enable shuffle in Activity settings." },
+          { "q": "Are Vietnamese diacritics rendered cleanly?", "a": "Yes, Nunito and Andika support full Vietnamese Unicode." },
+          { "q": "Can cards include images?", "a": "Yes, upload images to either side in the editor." },
+          { "q": "How many cards do I need at minimum?", "a": "Just 1 card minimum." },
+          { "q": "Do Flash cards work on mobile phones?", "a": "Yes, cards scale responsively down to 390px viewports." },
+          { "q": "Are Flash cards included in Basic?", "a": "Yes, free in the 12 Standard templates." }
+        ]
+      },
+      "speaking-cards": {
+        "heroSummary": "Deal randomized discussion prompts from a shuffled deck to spark speaking fluency, storytelling, and lively pair/group debates.",
+        "useCases": [
+          { "title": "ESL speaking warm-ups", "description": "Each learner draws a card and speaks for 30 seconds." },
+          { "title": "Creative storytelling", "description": "Draw character or setting prompts to build a class story." },
+          { "title": "Middle & high school debates", "description": "Deal randomized pro/con topics fairly across teams." },
+          { "title": "Morning circle check-ins", "description": "Open-ended prompts help shy students share comfortably." },
+          { "title": "Oral assessment practice", "description": "Ensure fair, non-repeating oral prompts." }
+        ],
+        "faqs": [
+          { "q": "Do drawn cards repeat in the same round?", "a": "Cards deal sequentially through a shuffled deck until all are drawn or reshuffled." },
+          { "q": "How are Speaking cards different from Flash cards?", "a": "Speaking cards focus on dealing random prompts with optional speaker notes rather than front/back answer flipping." },
+          { "q": "Can Speaking cards be assigned for auto-grading?", "a": "As an open-ended classroom speaking tool, it does not use auto-graded assignments." },
+          { "q": "Can I print Speaking cards for table groups?", "a": "Yes, print prompt cards for small-group tabletop discussions." },
+          { "q": "Can I add helpful sentence starters?", "a": "Yes, use each card's detail field for scaffolding hints." },
+          { "q": "Is Speaking cards a Pro template?", "a": "No, it is included free in the 12 Standard templates." },
+          { "q": "Can I switch a Quiz into Speaking cards?", "a": "Yes, in one click via Switch template." },
+          { "q": "Does dealing cards play sound?", "a": "Yes, gentle synthesized tones play and can be muted anytime." },
+          { "q": "Does it support fullscreen projection?", "a": "Yes, click the fullscreen button at bottom-right." },
+          { "q": "What is the minimum card count?", "a": "Minimum 1 card; 6–15 cards work great for a lesson." }
+        ]
+      },
+      "group-sort": {
+        "heroSummary": "Sort items into 2 to 8 distinct categories using drag-and-drop, tap-to-place, or keyboard selection to build classification mastery.",
+        "useCases": [
+          { "title": "Parts of speech", "description": "Classify nouns, verbs, adjectives, and adverbs." },
+          { "title": "Biology & habitats", "description": "Sort vertebrates, invertebrates, or ecosystems." },
+          { "title": "Number properties", "description": "Distinguish even vs odd, prime vs composite, or fractions." },
+          { "title": "Computing hardware", "description": "Categorize input vs output devices." },
+          { "title": "Phonics & pronunciation", "description": "Group words by vowel sound or -ed/-s ending." }
+        ],
+        "faqs": [
+          { "q": "How many groups can Group sort have?", "a": "Between 2 and 8 category groups per activity." },
+          { "q": "Can students sort without dragging?", "a": "Yes. Tap or focus any item, then tap or select its destination group." },
+          { "q": "Does Group sort score student accuracy?", "a": "Yes, it scores every item and supports Assignments and Leaderboards." },
+          { "q": "Can Group sort convert into Quiz?", "a": "Yes, each item automatically adapts into a multiple choice category question." },
+          { "q": "Can I print a Group sort worksheet?", "a": "Yes, printable mode shows category boxes and a word bank." },
+          { "q": "How many items can each group hold?", "a": "Up to 30 items per group; 3–6 items per group keep screens clean." },
+          { "q": "Do students get immediate visual feedback?", "a": "Yes, with check/cross indicators, SFX, and aria-live status updates." },
+          { "q": "Can students review answers after finishing?", "a": "Yes, when Show answers is enabled." },
+          { "q": "Do all 3 Visual Styles work with Group sort?", "a": "Yes, Classic, Clouds, and Underwater are supported." },
+          { "q": "Is Group sort available on the Basic plan?", "a": "Yes, included in the 12 Standard templates." }
+        ]
+      },
+      "complete-the-sentence": {
+        "heroSummary": "Build grammar, vocabulary, and contextual reading comprehension by placing missing words into sentence blanks—with optional distractors.",
+        "useCases": [
+          { "title": "Verb tenses & prepositions", "description": "Fill blanks with the right tense alongside plausible distractors." },
+          { "title": "Descriptive Vietnamese writing", "description": "Choose expressive adjectives and idioms for story sentences." },
+          { "title": "Science process descriptions", "description": "Complete water cycle or photosynthesis explanations." },
+          { "title": "History & geography facts", "description": "Place key figures or landmarks into summary statements." },
+          { "title": "Reading comprehension checks", "description": "Verify contextual understanding after a short passage." }
+        ],
+        "faqs": [
+          { "q": "How do I mark blanks when creating an activity?", "a": "Wrap any masked word in double curly braces, e.g. The cat is {{under}} the table." },
+          { "q": "Can I add distractor words?", "a": "Yes, add extra distractor words to challenge learners." },
+          { "q": "Does Complete the sentence support Assignments?", "a": "Yes, with automatic scoring and leaderboards." },
+          { "q": "Can students tap blanks instead of dragging?", "a": "Yes, tap a word chip and tap a blank slot, or use keyboard controls." },
+          { "q": "Can I switch it to Unjumble?", "a": "Yes, LessonPlay reconstructs the full sentence automatically." },
+          { "q": "Can I print a fill-in-the-blank worksheet?", "a": "Yes, prints underlined blanks with a word bank." },
+          { "q": "Can one sentence have multiple blanks?", "a": "Yes, mark as many {{word}} tokens as needed." },
+          { "q": "Can AI generate cloze sentences?", "a": "Yes, AI outputs valid {{word}} blanks and distractors." },
+          { "q": "Are Vietnamese accents preserved?", "a": "Yes, multi-word phrases and diacritics inside {{...}} work seamlessly." },
+          { "q": "Is it included in the free Basic plan?", "a": "Yes, part of the 12 Standard templates." }
+        ]
+      },
+      "spin-the-wheel": {
+        "heroSummary": "A vibrant classroom spinner wheel for randomly picking students, discussion prompts, brain breaks, or review questions fairly.",
+        "useCases": [
+          { "title": "Fair cold-calling", "description": "Keep everyone engaged with suspenseful random student picks." },
+          { "title": "30-second brain breaks", "description": "Spin for quick classroom energizers between lessons." },
+          { "title": "Topic allocation", "description": "Assign presentation themes fairly across teams." },
+          { "title": "Rapid sentence building", "description": "Spin a vocabulary word and have pairs make a sentence." },
+          { "title": "Team reward spinner", "description": "Spin for bonus points or classroom privileges." }
+        ],
+        "faqs": [
+          { "q": "Can I eliminate items after they are spun?", "a": "Yes, click Eliminate after a spin to remove that slice from remaining turns." },
+          { "q": "Does the wheel have spin sound effects?", "a": "Yes, synthesized tick audio accompanies the wheel and can be muted." },
+          { "q": "Why doesn't Spin the wheel have Assignments?", "a": "It is a live teacher-led classroom presenter tool without student grading." },
+          { "q": "Is Spin the wheel printable?", "a": "No, because its core mechanic is live screen spinning." },
+          { "q": "What is the minimum number of slices?", "a": "At least 2 items are required." },
+          { "q": "Can I spin items from an existing Quiz?", "a": "Yes, switch any Quiz into Spin the wheel in one click." },
+          { "q": "Does it respect prefers-reduced-motion?", "a": "Yes, motion reduces cleanly while still revealing the randomly chosen item." },
+          { "q": "Can I trigger a spin with the keyboard?", "a": "Yes, focus the Spin button and press Enter or Space." },
+          { "q": "Does the wheel scale crisply on projectors?", "a": "Yes, rendered as crisp vector SVG at any resolution." },
+          { "q": "Can I reset eliminated slices?", "a": "Yes, reset anytime to bring back all slices." }
+        ]
+      },
+      "unjumble": {
+        "heroSummary": "Rearrange scrambled words back into their proper grammatical order—ideal for syntax mastery, ESL sentence building, and primary writing.",
+        "useCases": [
+          { "title": "English question & tense order", "description": "Practice auxiliary verb placement and word order." },
+          { "title": "Primary Vietnamese sentences", "description": "Assemble subject-predicate clauses cleanly." },
+          { "title": "Short procedural steps", "description": "Put ordered steps back into sequence." },
+          { "title": "Idioms & proverbs", "description": "Rebuild classic sayings from shuffled words." },
+          { "title": "Post-reading recall", "description": "Reconstruct key sentences from the day's story." }
+        ],
+        "faqs": [
+          { "q": "How do students reorder words?", "a": "Drag tiles or tap/keyboard-select any two tokens to swap or place them." },
+          { "q": "Can I add a hint for each sentence?", "a": "Yes, add an optional clue below the sentence." },
+          { "q": "Does Unjumble support scored Assignments?", "a": "Yes, exact word order is scored automatically." },
+          { "q": "Can I print an Unjumble worksheet?", "a": "Yes, prints scrambled word lists with writing lines." },
+          { "q": "Do I need to scramble the words myself?", "a": "No, enter the correct sentence and LessonPlay scrambles it automatically." },
+          { "q": "Can Unjumble switch to Speaking or Flash cards?", "a": "Yes, switch formats via the sidebar anytime." },
+          { "q": "Are touch targets large enough on mobile?", "a": "Yes, every word tile meets the 44x44px minimum target rule." },
+          { "q": "Can AI create Unjumble activities?", "a": "Yes, select Unjumble in Generate With AI." },
+          { "q": "What is the minimum sentence count?", "a": "Minimum 1 sentence; 5–10 sentences are ideal." },
+          { "q": "Is Unjumble free on Basic?", "a": "Yes, included in the 12 Standard templates." }
+        ]
+      },
+      "find-the-match": {
+        "heroSummary": "Fast-paced matching where learners tap the right answer for each incoming prompt to clear matching tiles one by one.",
+        "useCases": [
+          { "title": "Rapid vocabulary recall", "description": "Tap the translation matching each flashed keyword." },
+          { "title": "Times table speed drills", "description": "Match multiplication prompts to the right product tile." },
+          { "title": "Chemical symbols", "description": "Clear element names by tapping their symbols." },
+          { "title": "Capitals & countries", "description": "Eliminate tiles on the board as prompts appear." },
+          { "title": "Leaderboard races", "description": "Reward both accuracy and speed on assignments." }
+        ],
+        "faqs": [
+          { "q": "How is Find the match different from Match up?", "a": "Find the match shows one prompt at a time and eliminates matching answer tiles as you tap them." },
+          { "q": "How do Lives affect gameplay?", "a": "If lives are limited in settings, each wrong tap deducts one life." },
+          { "q": "Can a Quiz adapt into Find the match?", "a": "Yes, both PAIR_SET and QUESTION_SET schemas adapt cleanly." },
+          { "q": "Does it support Assignments and Leaderboards?", "a": "Yes, both are supported." },
+          { "q": "Can I print Find the match?", "a": "Yes, prints as a clean matching worksheet." },
+          { "q": "Minimum items required?", "a": "At least 2 pairs." },
+          { "q": "Is keyboard navigation supported?", "a": "Yes, Tab to any tile and press Enter/Space." },
+          { "q": "Does it include audio feedback?", "a": "Yes, distinct correct and wrong tones play." },
+          { "q": "Does it work with Clouds and Underwater themes?", "a": "Yes, all 3 visual styles apply." },
+          { "q": "Is it included in Basic?", "a": "Yes, free in the 12 Standard templates." }
+        ]
+      },
+      "anagram": {
+        "heroSummary": "Unscramble jumbled letters to spell target words or short phrases—with NFC Unicode support preserving Vietnamese diacritics and word spaces.",
+        "useCases": [
+          { "title": "English spelling practice", "description": "Reinforce tricky letter patterns with definition clues." },
+          { "title": "Vietnamese spelling & tones", "description": "Every tone mark stays intact on its letter tile." },
+          { "title": "Key science terminology", "description": "Decode vocabulary from short hints." },
+          { "title": "Mystery word warm-up", "description": "Reveal today's lesson topic through a quick puzzle." },
+          { "title": "Proper nouns & geography", "description": "Practice accurate spelling of landmarks and figures." }
+        ],
+        "faqs": [
+          { "q": "Does Anagram break Vietnamese accents?", "a": "No. LessonPlay normalizes text to NFC so diacritics stay attached to each letter." },
+          { "q": "How are multi-word phrases handled?", "a": "Spaces between words remain fixed visual separators so learners see word boundaries." },
+          { "q": "Can learners tap letters instead of dragging?", "a": "Yes, tap any scrambled letter tile to place or swap it." },
+          { "q": "Can I add clues or images?", "a": "Yes, every word supports an optional text clue and image." },
+          { "q": "Can Match up switch into Anagram?", "a": "Yes, single words or short phrases adapt automatically." },
+          { "q": "Does Anagram support Assignments?", "a": "Yes, with scoring and leaderboards." },
+          { "q": "Can I print an Anagram sheet?", "a": "Yes, prints scrambled letters with clues and blank lines." },
+          { "q": "What is the max word length?", "a": "Words and short phrases up to 40 characters." },
+          { "q": "Does it work with the Primary font?", "a": "Yes, Andika provides clear single-story letters for younger learners." },
+          { "q": "Is Anagram free on Basic?", "a": "Yes, part of the 12 Standard templates." }
+        ]
+      },
+      "gameshow-quiz": {
+        "heroSummary": "High-energy TV quiz show format featuring countdown pressure, streak bonuses, and 50:50 + 2x score lifelines.",
+        "useCases": [
+          { "title": "Classroom game show review", "description": "Bring TV studio excitement to exam prep." },
+          { "title": "End-of-term team battles", "description": "Teams strategize when to spend 50:50 and 2x lifelines." },
+          { "title": "Speed & accuracy checks", "description": "Streak bonuses reward confident mastery." },
+          { "title": "Interactive whiteboard competitions", "description": "Big, high-contrast option tiles work great at the front of class." },
+          { "title": "Gamified homework", "description": "Boost completion rates on review assignments." }
+        ],
+        "faqs": [
+          { "q": "What lifelines are included in Gameshow quiz?", "a": "50:50 (removes half the wrong answers) and 2x (doubles points for the current question)." },
+          { "q": "How are bonus points calculated?", "a": "Correct answers earn base points plus streak bonuses, doubled if 2x is active." },
+          { "q": "Can I switch a regular Quiz to Gameshow quiz?", "a": "Yes, in one click without re-entering questions." },
+          { "q": "Does it include gameshow sound effects?", "a": "Yes, synthesized fanfare and feedback tones play and can be muted." },
+          { "q": "Can I assign Gameshow quiz as homework?", "a": "Yes, with automatic score submission and leaderboard." },
+          { "q": "Is it printable?", "a": "Yes, generates a multiple choice A4 worksheet." },
+          { "q": "How often can lifelines be used?", "a": "Each lifeline (50:50 and 2x) can be used once per game session." },
+          { "q": "Are buttons easy to tap on mobile?", "a": "Yes, all options and lifelines meet 44x44px touch standards." },
+          { "q": "Can I turn off sound effects?", "a": "Yes, click the audio toggle in the stage HUD." },
+          { "q": "Is Gameshow quiz free on Basic?", "a": "Yes, included in the 12 Standard templates." }
+        ]
+      },
+      "open-the-box": {
+        "heroSummary": "Tap numbered mystery boxes one by one to reveal hidden questions, challenges, or prompts—turning review into an exciting surprise.",
+        "useCases": [
+          { "title": "Lucky box Q&A", "description": "Students pick a numbered box to answer the hidden question." },
+          { "title": "Surprise speaking prompts", "description": "Each box reveals a mini roleplay or discussion card." },
+          { "title": "Team turn-taking", "description": "Groups take turns picking box numbers 1 through N." },
+          { "title": "Friday reward review", "description": "Mix review items with fun classroom bonuses." },
+          { "title": "Self-paced discovery", "description": "Learners open every box to complete an assignment." }
+        ],
+        "faqs": [
+          { "q": "What content types work with Open the box?", "a": "It accepts Item lists, Question sets (showing selectable options inside), and Pair sets." },
+          { "q": "Can boxes contain multiple choice questions?", "a": "Yes! When backed by a Question set, opening a box reveals answer options." },
+          { "q": "Does Open the box support Assignments?", "a": "Yes, with scoring and leaderboards." },
+          { "q": "Why doesn't Open the box have a printable mode?", "a": "Its core delight relies on interactive box-opening reveals on screen." },
+          { "q": "Can I switch a Quiz into Open the box?", "a": "Yes, via the Switch template sidebar in one click." },
+          { "q": "How many boxes are needed at minimum?", "a": "At least 2 boxes." },
+          { "q": "Are there box-opening sound effects?", "a": "Yes, synthesized reveal sounds play when a box opens." },
+          { "q": "Does it support keyboard access?", "a": "Yes, Tab to any numbered box and press Enter or Space." },
+          { "q": "Do Classic, Clouds, and Underwater styles apply?", "a": "Yes, boxes adapt to each visual theme." },
+          { "q": "Is Open the box free on Basic?", "a": "Yes, included in the 12 Standard templates." }
+        ]
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Transparent Pricing",
+    "title": "Choose the LessonPlay plan that fits your teaching",
+    "subtitle": "Start free forever. Upgrade anytime for unlimited activities, AI generation, printable PDFs, and 22 Pro templates.",
+    "tabs": {
+      "individual": "Individual plans",
+      "school": "School plans"
+    },
+    "billing": {
+      "monthly": "Pay Monthly",
+      "annually": "Pay Annually",
+      "saveBadge": "Save ~40%",
+      "perMonth": "/ month",
+      "billedAnnually": "Billed annually ({total} / year)",
+      "promoApplied": "10% promotional discount applied"
+    },
+    "recommendedBadge": "Recommended",
+    "freeLabel": "Free forever",
+    "currentPlanLabel": "Current plan",
+    "planNames": {
+      "basic": "Basic",
+      "standard": "Standard",
+      "pro": "Pro"
+    },
+    "planDescriptions": {
+      "basic": "Great for trying interactive classroom activities and student assignments.",
+      "standard": "For everyday teachers needing unlimited activities, AI drafting, and printables.",
+      "pro": "All 34 templates including arcade action games and early access to new formats."
+    },
+    "planCtas": {
+      "basic": "Get Started Free",
+      "standard": "Choose Standard",
+      "pro": "Choose Pro"
+    },
+    "planHighlights": {
+      "basic": [
+        "Up to 3 interactive activities",
+        "12 Standard templates",
+        "Visual styles & Primary fonts",
+        "Student assignments & My Results",
+        "IFrame embed, QR & Google Classroom"
+      ],
+      "standard": [
+        "Unlimited interactive activities",
+        "12 Standard templates",
+        "Generate With AI (Prompt & PDF/DOCX)",
+        "Unlimited community library search",
+        "Print worksheets & download PDFs",
+        "Full Activity settings & anti-cheating"
+      ],
+      "pro": [
+        "Everything in Standard",
+        "Unlock 22 Pro templates (34 total)",
+        "Arcade games: Maze chase, Airplane, Whack-a-mole...",
+        "Maths generator & Labelled diagram",
+        "Early access to upcoming templates"
+      ]
+    },
+    "proTemplatesSectionTitle": "22 Pro templates unlocked with Pro",
+    "comparisonTitle": "Compare plan features",
+    "comparisonCols": {
+      "feature": "Feature",
+      "basic": "Basic",
+      "standard": "Standard",
+      "pro": "Pro"
+    },
+    "comparisonRows": [
+      { "label": "Activities you can create", "basic": "Up to 3", "standard": "Unlimited", "pro": "Unlimited" },
+      { "label": "Interactive templates", "basic": "12 Standard", "standard": "12 Standard", "pro": "34 (12 Std + 22 Pro)" },
+      { "label": "One-click Switch template", "basic": true, "standard": true, "pro": true },
+      { "label": "Visual styles & Primary learner font", "basic": true, "standard": true, "pro": true },
+      { "label": "Student assignments & My Results", "basic": true, "standard": true, "pro": true },
+      { "label": "IFrame embed & oEmbed", "basic": true, "standard": true, "pro": true },
+      { "label": "Community library search", "basic": false, "standard": true, "pro": true },
+      { "label": "Generate With AI (Prompt / Files)", "basic": false, "standard": true, "pro": true },
+      { "label": "Printable worksheets & PDF export", "basic": false, "standard": true, "pro": true },
+      { "label": "Advanced settings (Countdown, Lives, Tab-blur)", "basic": false, "standard": true, "pro": true },
+      { "label": "22 Pro templates & early access", "basic": false, "standard": false, "pro": true }
+    ],
+    "socialProofTitle": "Trusted by 600,000+ teachers and 9,000+ schools",
+    "testimonials": [
+      {
+        "quote": "It takes me under two minutes to type ten new vocabulary words and project a live game on the whiteboard. Engagement jumped immediately.",
+        "author": "Ms. Nguyen Minh Thu",
+        "role": "Primary English Teacher, Ho Chi Minh City"
+      },
+      {
+        "quote": "Switching a Quiz straight into Gameshow quiz and printing an A4 worksheet for homework saves me hours of prep every single week.",
+        "author": "Mr. Tran Quoc Bao",
+        "role": "Middle School Math Teacher, Hanoi"
+      },
+      {
+        "quote": "Students open assignments with a simple code and zero logins, while I still get per-question accuracy charts to plan tomorrow's review.",
+        "author": "Ms. Emily Carter",
+        "role": "ESL Coordinator, Da Nang"
+      }
+    ],
+    "mockCheckout": {
+      "title": "Plan Upgrade Preview (Demo Checkout)",
+      "description": "This is a local product demo — no real payment card or billing charge is processed.",
+      "selectedPlan": "Selected plan",
+      "billingCycle": "Billing cycle",
+      "estimatedTotal": "Estimated rate",
+      "demoApplyButton": "Switch to this plan in Demo Mode",
+      "demoApplying": "Updating plan...",
+      "demoSuccess": "Your account is now on {plan}! You can test those features immediately.",
+      "demoLoginRequired": "Log in with a demo account (or sign up) to switch your active session plan.",
+      "nonDemoNote": "Online checkout is in preview mode. Contact your administrator to activate this tier.",
+      "goToLogin": "Go to Log In",
+      "close": "Close"
+    },
+    "school": {
+      "title": "School Plans",
+      "subtitle": "Equip your department or entire school with multi-teacher volume discounts and licence-key provisioning.",
+      "sliderLabel": "Number of teachers in your school or department",
+      "seatsValue": "{count} teacher",
+      "seatsUpTo": "Up to {count} teachers",
+      "seatsMore": "More than 50 teachers (Custom quote)",
+      "discountNote": "Volume benefit: {note}",
+      "annualTotalLabel": "Estimated annual total",
+      "perTeacherMonthLabel": "Equivalent to {price} / teacher / month",
+      "contactSalesCta": "Request quote & invoice",
+      "activateSchoolCta": "Select School Plan",
+      "moreCustomPrice": "Custom Quote",
+      "moreCustomDesc": "Tailored district or multi-campus pricing with dedicated onboarding and invoice billing.",
+      "faqsTitle": "School Plan FAQs",
+      "faqs": [
+        {
+          "q": "Can our school pay by official invoice or bank transfer?",
+          "a": "Yes. School plans support annual quotes, purchase orders, and institutional bank transfers."
+        },
+        {
+          "q": "How do teachers join our School Plan?",
+          "a": "School administrators receive licence keys or invite codes that teachers apply during signup or in Account Settings."
+        },
+        {
+          "q": "Can teachers test LessonPlay before purchasing seats?",
+          "a": "Yes. Every teacher can start with a free Basic account to try the 12 Standard templates right away."
+        },
+        {
+          "q": "Can we reassign seats if staff changes?",
+          "a": "Yes. Administrators can revoke and reassign licence seats to new teachers anytime."
+        }
+      ],
+      "quoteModalTitle": "School Quote Request (Preview)",
+      "quoteModalDesc": "This is an interactive UI preview. No external sales request or billing data is transmitted.",
+      "schoolNameLabel": "School / Organization name",
+      "schoolNamePlaceholder": "e.g. Chu Van An Primary School",
+      "contactEmailLabel": "Work email",
+      "contactEmailPlaceholder": "admin@school.edu",
+      "submitQuote": "Submit Preview Request",
+      "quoteSuccess": "Preview quote recorded for {seats} (local UI preview only)."
+    }
+  },
+  "auth": {
+    "loginTitle": "Log in to LessonPlay",
+    "loginSubtitle": "Continue building interactive activities and reviewing student results.",
+    "signupTitle": "Create your free account",
+    "signupSubtitle": "Create unlimited interactive activities, print PDFs, and use AI tools completely free.",
+    "googleSignIn": "Continue with Google",
+    "orDivider": "or continue with email",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "teacher@school.edu",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "At least 8 characters",
+    "confirmPasswordLabel": "Confirm password",
+    "displayNameLabel": "Display name",
+    "displayNamePlaceholder": "e.g. Ms. Sarah Nguyen",
+    "countryLabel": "Location",
+    "rememberMe": "Remember me?",
+    "forgotPassword": "Forgot your password?",
+    "forgotPasswordTitle": "Reset your password",
+    "forgotPasswordDesc": "Enter your registered email to receive a password reset link.",
+    "sendResetLink": "Send reset link",
+    "resetLinkSent": "If an account exists for that email, a password reset link has been sent.",
+    "licenceKeyLink": "Sign up with licence key",
+    "licenceKeyTitle": "Activate with a school licence key",
+    "licenceKeyDesc": "School Plan accounts are provisioned by your school administrator or via our School pricing page.",
+    "viewSchoolPlans": "View School Plans",
+    "acceptTermsPrefix": "I accept the",
+    "termsOfUse": "Terms of Use",
+    "privacyPolicy": "Privacy Policy",
+    "andWord": "and",
+    "cookiePolicy": "Cookie Policy",
+    "marketingOptIn": "Send me classroom tips and new template updates by email.",
+    "loginButton": "Log In",
+    "loggingIn": "Logging in...",
+    "signupButton": "Create Free Account",
+    "signingUp": "Creating account...",
+    "noAccount": "Don't have an account yet?",
+    "haveAccount": "Already have an account?",
+    "goToSignup": "Sign Up For Free",
+    "goToLogin": "Log In",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "termsRequired": "Please accept the Terms of Use and Privacy Policy.",
+    "passwordMismatch": "Passwords do not match.",
+    "passwordTooShort": "Password must be at least 8 characters.",
+    "invalidEmail": "Please enter a valid email address.",
+    "supabaseUnconfigured": "Supabase authentication is not configured in this local environment.",
+    "signupSuccessConfirm": "Account created! Please check your inbox to confirm your email address.",
+    "close": "Close"
+  },
+  "account": {
+    "settingsTitle": "Account Settings",
+    "settingsSubtitle": "Manage your display name, location, language, and current plan.",
+    "emailReadOnly": "Account email",
+    "planLabel": "Current plan",
+    "localeLabel": "Interface language",
+    "localeVi": "Tiếng Việt",
+    "localeEn": "English",
+    "saveChanges": "Save changes",
+    "savingChanges": "Saving...",
+    "savedSuccess": "Account settings saved.",
+    "signOut": "Sign out",
+    "demoPlanTitle": "Demo Plan Switcher",
+    "demoPlanDesc": "Visible only when NEXT_PUBLIC_DEMO_MODE=true for plan testing.",
+    "switchToPlan": "Switch to",
+    "planUpdated": "Demo plan updated."
+  }
+}

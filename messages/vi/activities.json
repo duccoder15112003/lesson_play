@@ -1,0 +1,118 @@
+{
+  "title": "Hoạt động của tôi",
+  "subtitle": "Quản lý bài học tương tác, thư mục cá nhân và tài nguyên cộng đồng đã lưu.",
+  "createActivity": "Tạo hoạt động",
+  "newFolder": "Thư mục mới",
+  "searchPlaceholder": "Tìm kiếm hoạt động của tôi...",
+  "clearSearch": "Xóa tìm kiếm",
+  "authGate": {
+    "title": "Đăng nhập để quản lý hoạt động",
+    "description": "Đăng nhập hoặc tạo tài khoản Basic miễn phí để sắp xếp thư mục, chia sẻ bài học và giao bài cho học sinh.",
+    "loginCta": "Đăng nhập",
+    "signupCta": "Đăng ký miễn phí"
+  },
+  "filters": {
+    "all": "Tất cả",
+    "private": "Riêng tư",
+    "public": "Công khai",
+    "saved": "Đã lưu"
+  },
+  "folders": {
+    "heading": "Thư mục",
+    "allFolders": "Tất cả thư mục",
+    "unfiled": "Chưa phân loại",
+    "mobileLabel": "Thư mục",
+    "renameAction": "Đổi tên thư mục {name}",
+    "deleteAction": "Xóa thư mục {name}",
+    "createTitle": "Tạo thư mục mới",
+    "createDescription": "Sắp xếp các hoạt động theo lớp học, chuyên đề hoặc môn học.",
+    "renameTitle": "Đổi tên thư mục",
+    "renameDescription": "Nhập tên mới cho thư mục này.",
+    "nameLabel": "Tên thư mục",
+    "namePlaceholder": "Ví dụ: Tiếng Anh Lớp 4",
+    "parentLabel": "Thư mục cha (tùy chọn)",
+    "noParent": "Cấp cao nhất",
+    "createSubmit": "Tạo thư mục",
+    "renameSubmit": "Lưu tên",
+    "deleteTitle": "Xóa thư mục?",
+    "deleteDescription": "Xóa \"{name}\" sẽ đưa các hoạt động bên trong về Tất cả thư mục mà không xóa hoạt động.",
+    "deleteConfirm": "Xóa thư mục",
+    "emptyFolder": "Chưa có hoạt động nào trong thư mục này."
+  },
+  "quota": {
+    "planLabel": "Gói Basic",
+    "used": "Đã dùng {count} / {limit} hoạt động",
+    "reachedHint": "Đã đạt giới hạn hoạt động. Nâng cấp lên Standard để tạo không giới hạn.",
+    "upgrade": "Nâng cấp"
+  },
+  "visibility": {
+    "private": "Riêng tư",
+    "public": "Công khai",
+    "unlisted": "Không công khai",
+    "savedBadge": "Đã lưu"
+  },
+  "card": {
+    "menuLabel": "Tùy chọn cho {title}",
+    "byAuthor": "bởi {author}",
+    "plays": "{count} lượt chơi"
+  },
+  "menu": {
+    "editContent": "Sửa nội dung",
+    "rename": "Đổi tên",
+    "duplicate": "Nhân bản",
+    "moveToFolder": "Chuyển vào thư mục",
+    "shareOrMakePublic": "Chia sẻ / Công khai",
+    "manageVisibility": "Hiển thị & thẻ",
+    "setAssignment": "Giao bài tập",
+    "embed": "Nhúng (Embed)",
+    "delete": "Xóa"
+  },
+  "dialogs": {
+    "cancel": "Hủy",
+    "saving": "Đang lưu...",
+    "renameTitle": "Đổi tên hoạt động",
+    "renameDescription": "Cập nhật tiêu đề mới cho hoạt động.",
+    "titleLabel": "Tiêu đề hoạt động",
+    "titlePlaceholder": "Nhập tiêu đề hoạt động...",
+    "renameSubmit": "Lưu tiêu đề",
+    "moveTitle": "Chuyển vào thư mục",
+    "moveDescription": "Chọn thư mục cho \"{title}\".",
+    "folderLabel": "Thư mục đích",
+    "moveSubmit": "Chuyển hoạt động",
+    "deleteTitle": "Xóa hoạt động?",
+    "deleteDescription": "Bạn có chắc chắn muốn xóa vĩnh viễn \"{title}\"? Hành động này không thể hoàn tác.",
+    "deleteConfirm": "Xóa hoạt động",
+    "deleting": "Đang xóa..."
+  },
+  "makePublic": {
+    "title": "Chia sẻ / Công khai",
+    "description": "Chọn chế độ hiển thị cho \"{title}\". Khi công khai lên Cộng đồng, cần chọn ít nhất 1 thẻ Độ tuổi, Môn học hoặc Chủ đề.",
+    "currentStatus": "Trạng thái hiện tại",
+    "tagsTitle": "Chọn thẻ phân loại (bắt buộc ít nhất 1 thẻ để Công khai)",
+    "tagsRequiredError": "Vui lòng chọn ít nhất 1 thẻ (Độ tuổi, Môn học hoặc Chủ đề) trước khi công khai hoạt động.",
+    "categories": {
+      "age": "Độ tuổi / Lớp",
+      "subject": "Môn học",
+      "topic": "Chủ đề"
+    },
+    "selectedCount": "Đã chọn {count} thẻ",
+    "publishCta": "Công khai hoạt động",
+    "updateTagsCta": "Lưu thẻ công khai",
+    "makePrivateCta": "Chuyển về Riêng tư",
+    "openShareModal": "Sao chép link, QR & Chia sẻ",
+    "close": "Đóng"
+  },
+  "states": {
+    "loading": "Đang tải hoạt động của bạn...",
+    "errorTitle": "Không thể thực hiện thao tác",
+    "retry": "Thử lại",
+    "emptyTitle": "Không tìm thấy hoạt động",
+    "emptyAll": "Bạn chưa tạo hoạt động nào. Chọn một khuôn mẫu để tạo bài học tương tác đầu tiên trong 1 phút.",
+    "emptyFiltered": "Không có hoạt động nào khớp với thư mục, bộ lọc hoặc từ khóa tìm kiếm.",
+    "emptySaved": "Bạn chưa lưu hoạt động cộng đồng nào. Hãy khám phá thư viện Cộng đồng và đánh dấu các bài yêu thích.",
+    "browseCommunity": "Khám phá Cộng đồng",
+    "clearFilters": "Xóa bộ lọc",
+    "duplicating": "Đang nhân bản...",
+    "resultsCount": "{count} hoạt động"
+  }
+}

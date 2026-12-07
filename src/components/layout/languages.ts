@@ -1,0 +1,55 @@
+import type { AppLocale } from '@/i18n/routing';
+
+export interface SupportedLanguage {
+  code: string;
+  label: string;
+  uiLocale: AppLocale;
+}
+
+export const SUPPORTED_45_LANGUAGES: readonly SupportedLanguage[] = [
+  { code: 'vi', label: 'Tiếng Việt', uiLocale: 'vi' },
+  { code: 'en', label: 'English', uiLocale: 'en' },
+  { code: 'es', label: 'Español', uiLocale: 'en' },
+  { code: 'fr', label: 'Français', uiLocale: 'en' },
+  { code: 'de', label: 'Deutsch', uiLocale: 'en' },
+  { code: 'pt', label: 'Português', uiLocale: 'en' },
+  { code: 'it', label: 'Italiano', uiLocale: 'en' },
+  { code: 'nl', label: 'Nederlands', uiLocale: 'en' },
+  { code: 'pl', label: 'Polski', uiLocale: 'en' },
+  { code: 'ru', label: 'Русский', uiLocale: 'en' },
+  { code: 'uk', label: 'Українська', uiLocale: 'en' },
+  { code: 'ro', label: 'Română', uiLocale: 'en' },
+  { code: 'cs', label: 'Čeština', uiLocale: 'en' },
+  { code: 'sk', label: 'Slovenčina', uiLocale: 'en' },
+  { code: 'hu', label: 'Magyar', uiLocale: 'en' },
+  { code: 'bg', label: 'Български', uiLocale: 'en' },
+  { code: 'hr', label: 'Hrvatski', uiLocale: 'en' },
+  { code: 'sr', label: 'Српски', uiLocale: 'en' },
+  { code: 'sl', label: 'Slovenščina', uiLocale: 'en' },
+  { code: 'el', label: 'Ελληνικά', uiLocale: 'en' },
+  { code: 'tr', label: 'Türkçe', uiLocale: 'en' },
+  { code: 'ar', label: 'العربية', uiLocale: 'en' },
+  { code: 'he', label: 'עברית', uiLocale: 'en' },
+  { code: 'fa', label: 'فارسی', uiLocale: 'en' },
+  { code: 'hi', label: 'हिन्दी', uiLocale: 'en' },
+  { code: 'bn', label: 'বাংলা', uiLocale: 'en' },
+  { code: 'ta', label: 'தமிழ்', uiLocale: 'en' },
+  { code: 'th', label: 'ไทย', uiLocale: 'en' },
+  { code: 'id', label: 'Bahasa Indonesia', uiLocale: 'en' },
+  { code: 'ms', label: 'Bahasa Melayu', uiLocale: 'en' },
+  { code: 'fil', label: 'Filipino', uiLocale: 'en' },
+  { code: 'zh-CN', label: '简体中文', uiLocale: 'en' },
+  { code: 'zh-TW', label: '繁體中文', uiLocale: 'en' },
+  { code: 'ja', label: '日本語', uiLocale: 'en' },
+  { code: 'ko', label: '한국어', uiLocale: 'en' },
+  { code: 'sv', label: 'Svenska', uiLocale: 'en' },
+  { code: 'da', label: 'Dansk', uiLocale: 'en' },
+  { code: 'nb', label: 'Norsk', uiLocale: 'en' },
+  { code: 'fi', label: 'Suomi', uiLocale: 'en' },
+  { code: 'et', label: 'Eesti', uiLocale: 'en' },
+  { code: 'lv', label: 'Latviešu', uiLocale: 'en' },
+  { code: 'lt', label: 'Lietuvių', uiLocale: 'en' },
+  { code: 'ca', label: 'Català', uiLocale: 'en' },
+  { code: 'gl', label: 'Galego', uiLocale: 'en' },
+  { code: 'eu', label: 'Euskara', uiLocale: 'en' },
+] as const;
