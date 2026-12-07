@@ -1,0 +1,937 @@
+{
+  "brandName": "LessonPlay",
+  "tagline": "Tạo bài giảng tương tác nhanh hơn",
+  "brand": {
+    "name": "LessonPlay",
+    "tagline": "Tạo bài giảng tương tác nhanh hơn",
+    "heroHeadline": "Dạy hiệu quả hơn, soạn bài nhanh hơn."
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "features": "Tính năng",
+    "community": "Cộng đồng",
+    "pricePlans": "Bảng giá",
+    "create": "Tạo hoạt động",
+    "myActivities": "Hoạt động của tôi",
+    "myResults": "Kết quả",
+    "login": "Đăng nhập",
+    "signup": "Đăng ký miễn phí",
+    "accountSettings": "Cài đặt tài khoản",
+    "signOut": "Đăng xuất",
+    "openMenu": "Mở menu điều hướng",
+    "closeMenu": "Đóng menu điều hướng",
+    "language": "Ngôn ngữ",
+    "moreLanguages": "45 ngôn ngữ được hỗ trợ",
+    "activeLanguageNote": "Giao diện hỗ trợ đầy đủ Tiếng Việt và English; các ngôn ngữ khu vực khác dùng cho nội dung học liệu.",
+    "contact": "Giới thiệu & Liên hệ",
+    "terms": "Điều khoản sử dụng",
+    "privacy": "Chính sách bảo mật",
+    "demoModeBadge": "Chế độ Demo"
+  },
+  "hero": {
+    "title": "Dạy nhiều hơn, soạn bài nhẹ hơn.",
+    "cta": "Đăng ký để bắt đầu tạo"
+  },
+  "status": {
+    "loading": "Đang tải...",
+    "error": "Đã xảy ra lỗi. Vui lòng thử lại.",
+    "retry": "Thử lại"
+  },
+  "promoBanner": {
+    "badge": "Ưu đãi lớp học",
+    "text": "Giảm ngay 10% khi nâng cấp gói Standard hoặc Pro cho năm học mới!",
+    "cta": "Nhận ưu đãi 10%",
+    "dismiss": "Đóng thông báo ưu đãi"
+  },
+  "cookieConsent": {
+    "title": "Tùy chọn Cookie & Quyền riêng tư",
+    "description": "LessonPlay sử dụng cookie thiết yếu để duy trì phiên đăng nhập và tùy chọn ngôn ngữ. Bạn có thể tùy chỉnh các cookie phân tích không bắt buộc.",
+    "reject": "Từ chối",
+    "accept": "Chấp nhận tất cả",
+    "preferences": "Tùy chọn",
+    "modalTitle": "Cài đặt quyền riêng tư Cookie",
+    "modalDesc": "Quản lý loại cookie bạn cho phép trên LessonPlay.",
+    "essentialTitle": "Cookie thiết yếu (Luôn bật)",
+    "essentialDesc": "Cần thiết cho xác thực phiên, bảo mật và lưu ngôn ngữ giao diện.",
+    "functionalTitle": "Cookie trải nghiệm lớp học",
+    "functionalDesc": "Ghi nhớ lựa chọn âm thanh, bộ lọc gần đây và trạng thái đóng banner.",
+    "analyticsTitle": "Cookie phân tích cải thiện sản phẩm",
+    "analyticsDesc": "Giúp chúng tôi đo lường hiệu năng tải trang ẩn danh (không theo dõi học sinh).",
+    "savePreferences": "Lưu tùy chọn"
+  },
+  "footer": {
+    "sitemapTitle": "Khám phá",
+    "companyTitle": "Tài nguyên & Pháp lý",
+    "aboutLink": "Về LessonPlay",
+    "featuresLink": "Tính năng nổi bật",
+    "communityLink": "Thư viện cộng đồng",
+    "pricePlansLink": "Bảng giá cá nhân",
+    "schoolPlansLink": "Gói trường học",
+    "cookiePolicy": "Chính sách Cookie",
+    "privacyPolicy": "Chính sách bảo mật",
+    "termsOfUse": "Điều khoản sử dụng",
+    "coppaLabel": "Tuân thủ iKeepSafe COPPA",
+    "ferpaLabel": "Tuân thủ FERPA",
+    "languagesTitle": "Ngôn ngữ lớp học (45 ngôn ngữ)",
+    "copyright": "© 2026 LessonPlay. Mọi quyền được bảo lưu."
+  },
+  "gating": {
+    "proactive": {
+      "badge": "Dành cho giáo viên",
+      "title": "Tạo bài học tương tác chỉ trong 1 phút",
+      "description": "Bạn có thể chơi thử miễn phí ngay bây giờ, hoặc tạo tài khoản Basic miễn phí để tự thiết kế trò chơi và giao bài cho học sinh.",
+      "benefits": [
+        "12 mẫu trò chơi tương tác chuẩn miễn phí",
+        "Đổi mẫu trò chơi và giao diện chỉ với 1 cú nhấp",
+        "Giao bài không cần học sinh tạo tài khoản"
+      ],
+      "signupCta": "Đăng ký miễn phí",
+      "loginCta": "Đăng nhập",
+      "continueGuest": "Đóng và tiếp tục chơi thử"
+    },
+    "loginRequired": {
+      "title": "Đăng nhập để tiếp tục",
+      "description": "Tạo tài khoản LessonPlay miễn phí hoặc đăng nhập để lưu hoạt động, chỉnh sửa bản sao, đổi giao diện và chia sẻ bài giảng.",
+      "defaultActionLabel": "mở khóa tính năng này",
+      "loginCta": "Đăng nhập",
+      "signupCta": "Đăng ký tài khoản Basic miễn phí",
+      "cancel": "Để sau"
+    },
+    "subscriptionRequired": {
+      "badge": "Gói Standard / Pro",
+      "title": "Nâng cấp để mở khóa toàn bộ công cụ",
+      "description": "Gói Standard và Pro giúp giáo viên tiết kiệm tối đa thời gian soạn giảng và quản lý lớp học.",
+      "benefits": [
+        "Tạo không giới hạn hoạt động tương tác",
+        "Tìm kiếm toàn bộ thư viện cộng đồng",
+        "Generate With AI từ chủ đề hoặc tệp PDF/DOCX",
+        "In phiếu bài tập & tải PDF tùy chỉnh cỡ chữ",
+        "Đầy đủ cài đặt nâng cao: đếm ngược, số mạng, chống gian lận"
+      ],
+      "subscribeCta": "Đăng ký gói LessonPlay",
+      "haveAccountLogin": "Đã có tài khoản? Đăng nhập",
+      "cancel": "Đóng"
+    }
+  },
+  "home": {
+    "heroBullets": [
+      "Tạo hoạt động tương tác chỉ trong 1 phút — thủ công hoặc bằng AI",
+      "Khám phá thư viện học liệu cộng đồng song ngữ sẵn sàng giảng dạy",
+      "Chuyển đổi giữa 12+ mẫu trò chơi và phiếu bài tập in chỉ với 1 nhấp"
+    ],
+    "previewCaption": "Tạo các hoạt động như thế này",
+    "previewSampleTitle": "Trò chơi Clouds — Trời thế nào?",
+    "previewQuestion": "Trời hôm nay thế nào?",
+    "previewQuestionSub": "What's the weather like?",
+    "previewCorrectFeedback": "Chính xác! Trời có nắng và mây nhẹ.",
+    "previewWrongFeedback": "Thử lại nhé! Quan sát biểu tượng mặt trời phía trên.",
+    "previewOptions": [
+      { "id": "sunny", "label": "Trời nắng (Sunny)", "isCorrect": true },
+      { "id": "rainy", "label": "Trời mưa (Rainy)", "isCorrect": false },
+      { "id": "snowy", "label": "Có tuyết (Snowy)", "isCorrect": false },
+      { "id": "stormy", "label": "Có bão (Stormy)", "isCorrect": false }
+    ],
+    "stepsTitle": "Đơn giản như 1-2-3",
+    "stepsSubtitle": "Không cần kỹ năng thiết kế phức tạp. Nhập nội dung một lần, dạy theo nhiều cách.",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Chọn một khuôn mẫu",
+        "description": "Lựa chọn từ các trò chơi trắc nghiệm, nối cặp, lật thẻ, vòng quay hoặc phân loại nhóm."
+      },
+      {
+        "number": "2",
+        "title": "Nhập nội dung của bạn",
+        "description": "Gõ nhanh câu hỏi, cặp từ vựng, hoặc nhờ AI gợi ý từ tệp tài liệu, rồi nhấn Hoàn tất."
+      },
+      {
+        "number": "3",
+        "title": "Chơi trên mọi thiết bị hoặc in ra giấy",
+        "description": "Chiếu trên bảng tương tác, gửi link cho học sinh làm bài, hoặc in thành phiếu bài tập."
+      }
+    ],
+    "benefitsTitle": "Thiết kế để tiết kiệm thời gian cho giáo viên",
+    "benefitsSubtitle": "Mọi công cụ cần thiết để biến bài giảng tĩnh thành trải nghiệm lớp học sôi nổi.",
+    "benefits": [
+      {
+        "key": "ai",
+        "title": "Soạn trong 1 phút + AI",
+        "description": "Tạo bộ câu hỏi hoặc cặp từ trong tích tắc từ chủ đề bài học hay tài liệu TXT/PDF/DOCX."
+      },
+      {
+        "key": "templates",
+        "title": "12 mẫu hoạt động tương tác",
+        "description": "12 mẫu trò chơi và hoạt động lớp học hoàn toàn miễn phí cho mọi môn học và lứa tuổi."
+      },
+      {
+        "key": "community",
+        "title": "Tài nguyên sẵn dùng",
+        "description": "Tham khảo và sao chép các hoạt động công khai do giáo viên khác chia sẻ để chỉnh sửa lại."
+      },
+      {
+        "key": "printables",
+        "title": "In bất kỳ hoạt động nào",
+        "description": "Chuyển đổi hoạt động tương tác thành phiếu bài tập A4 với cỡ chữ tiểu học và nhiều bản/trang."
+      },
+      {
+        "key": "teach",
+        "title": "Dạy theo cách của bạn",
+        "description": "Đổi mẫu trò chơi tức thì bằng 1 cú nhấp mà không phải nhập lại dữ liệu gốc."
+      },
+      {
+        "key": "customize",
+        "title": "Tùy chỉnh linh hoạt",
+        "description": "Chọn chủ đề Classic, Clouds, Underwater, font chữ Andika cho tiểu học và quy tắc tính điểm."
+      }
+    ],
+    "explorePlansCta": "Xem các gói dịch vụ",
+    "templatesTitle": "Tìm hiểu về các khuôn mẫu",
+    "templatesSubtitle": "Khám phá chi tiết từng mẫu hoạt động chuẩn — kèm ví dụ cộng đồng, hướng dẫn sư phạm và câu hỏi thường gặp."
+  },
+  "features": {
+    "badge": "Tổng quan tính năng",
+    "title": "Mọi thứ bạn cần để tạo bài học tương tác cuốn hút",
+    "subtitle": "Khám phá 8 năng lực cốt lõi giúp LessonPlay rút ngắn thời gian chuẩn bị giáo án và tăng hứng thú lớp học.",
+    "quickNavLabel": "Chuyển nhanh tới mục",
+    "ctaBannerTitle": "Sẵn sàng tạo hoạt động đầu tiên?",
+    "ctaBannerDesc": "Bắt đầu miễn phí với 12 mẫu tương tác chuẩn — không cần thẻ tín dụng.",
+    "ctaBannerButton": "Đăng ký miễn phí ngay",
+    "sections": [
+      {
+        "id": "interactives-printables",
+        "navLabel": "Tương tác & Bản in",
+        "title": "Hoạt động tương tác và phiếu bài tập in",
+        "description": "Tạo hoạt động vừa chạy mượt trên bảng tương tác, máy tính bảng, điện thoại, vừa chuyển thành phiếu bài tập in A4 chỉ bằng một nút bấm.",
+        "highlights": [
+          "Tùy chỉnh số bản in trên mỗi trang (1, 2 hoặc 4 bản/trang)",
+          "Hỗ trợ font Primary (Andika) nét đơn rõ ràng cho học sinh tiểu học",
+          "Xuất PDF hoặc in trực tiếp qua hộp thoại trình duyệt"
+        ],
+        "faqs": [
+          {
+            "q": "Mẫu nào hỗ trợ in phiếu bài tập?",
+            "a": "Hầu hết các mẫu chuẩn như Trắc nghiệm, Nối cặp, Thẻ ghi nhớ, Phân loại nhóm, Điền từ, Sắp xếp câu và Đảo chữ đều hỗ trợ in phiếu bài tập."
+          },
+          {
+            "q": "Tôi có cần gói trả phí để in không?",
+            "a": "Tính năng in phiếu bài tập và tải PDF hoàn toàn miễn phí cho mọi tài khoản."
+          }
+        ]
+      },
+      {
+        "id": "create-templates",
+        "navLabel": "Tạo bằng khuôn mẫu",
+        "title": "Tạo nhanh bằng khuôn mẫu có sẵn",
+        "description": "Không phải lập trình hay căn chỉnh từng khung hình. Bạn chỉ cần chọn khuôn mẫu và nhập danh sách câu hỏi, cặp từ hoặc đoạn văn.",
+        "highlights": [
+          "12 mẫu chuẩn sẵn sàng từ gói Basic miễn phí",
+          "Tự động hỗ trợ kéo thả, bàn phím và chạm để chọn",
+          "Tích hợp Generate With AI giúp khởi tạo bản nháp trong vài giây"
+        ],
+        "faqs": [
+          {
+            "q": "Gói Basic miễn phí tạo được bao nhiêu hoạt động?",
+            "a": "Mọi tài khoản đều có thể tạo hoạt động không giới hạn và sử dụng toàn bộ 12 mẫu tương tác miễn phí."
+          }
+        ]
+      },
+      {
+        "id": "switching-template",
+        "navLabel": "Chuyển đổi mẫu",
+        "title": "Đổi khuôn mẫu chỉ với một cú nhấp",
+        "description": "Từ một bộ dữ liệu duy nhất, LessonPlay tự động đánh giá tính tương thích và cho phép chuyển đổi ngay sang nhiều trò chơi khác nhau.",
+        "highlights": [
+          "Không làm mất dữ liệu gốc khi xem thử mẫu khác",
+          "Ví dụ: Bộ câu hỏi Quiz có thể đổi sang Đố vui truyền hình, Mở hộp bí mật hoặc Vòng quay",
+          "Chủ sở hữu có thể lưu làm mẫu mặc định bằng nút Đặt làm mặc định"
+        ],
+        "faqs": [
+          {
+            "q": "Chuyển đổi mẫu có làm hỏng nội dung cũ không?",
+            "a": "Không. Nội dung gốc luôn được bảo toàn; hệ thống chỉ chuyển đổi tạm thời để trình chiếu trừ khi bạn tự chỉnh sửa nội dung."
+          }
+        ]
+      },
+      {
+        "id": "edit-any-activity",
+        "navLabel": "Chỉnh sửa hoạt động",
+        "title": "Chỉnh sửa linh hoạt mọi hoạt động",
+        "description": "Tìm thấy một hoạt động hay từ cộng đồng nhưng muốn đổi vài câu hỏi cho phù hợp lớp mình? Nhấn Chỉnh sửa nội dung để nhân bản về kho riêng.",
+        "highlights": [
+          "Tạo bản sao riêng tư mà không ảnh hưởng tác giả gốc",
+          "Sắp xếp lại thứ tự câu bằng kéo thả hoặc nút Lên/Xuống",
+          "Đính kèm hình ảnh, âm thanh an toàn cho lớp học"
+        ],
+        "faqs": [
+          {
+            "q": "Chỉnh sửa hoạt động của giáo viên khác có ảnh hưởng bản gốc không?",
+            "a": "Không bao giờ. Hệ thống tự động tạo bản sao riêng trong Hoạt động của tôi để bạn tùy biến."
+          }
+        ]
+      },
+      {
+        "id": "visual-styles",
+        "navLabel": "Giao diện & Tùy chọn",
+        "title": "Phong cách đồ họa và tùy chọn luật chơi",
+        "description": "Thay đổi bầu không khí lớp học với chủ đề Classic, Clouds hoặc Underwater cùng các thiết lập đồng hồ, số mạng và chống gian lận.",
+        "highlights": [
+          "3 phong cách đồ họa kết hợp hiệu ứng âm thanh tổng hợp trực tiếp",
+          "Tùy chỉnh đồng hồ đếm lên, đếm ngược, xáo trộn câu/đáp án",
+          "Làm mờ màn hình khi học sinh rời tab làm bài"
+        ],
+        "faqs": [
+          {
+            "q": "Học sinh có bị phân tâm trên điện thoại không?",
+            "a": "Trên di động, sân khấu trò chơi hiển thị toàn chiều rộng và tự động ẩn bảng chọn giao diện để tối ưu thao tác chạm."
+          }
+        ]
+      },
+      {
+        "id": "student-assignments",
+        "navLabel": "Giao bài học sinh",
+        "title": "Giao bài tập và theo dõi kết quả tức thì",
+        "description": "Tạo mã giao bài trong vài giây. Học sinh chỉ cần mở link, nhập tên (hoặc ẩn danh) và làm bài mà không cần tạo tài khoản.",
+        "highlights": [
+          "Tuân thủ COPPA/FERPA: không thu thập email hay dữ liệu cá nhân học sinh",
+          "Thống kê điểm trung bình, phân bố điểm và tỷ lệ đúng theo từng câu",
+          "Xuất báo cáo CSV và cập nhật bảng xếp hạng theo thời gian thực"
+        ],
+        "faqs": [
+          {
+            "q": "Học sinh có cần đăng nhập để làm bài giao không?",
+            "a": "Không. Học sinh truy cập trực tiếp qua liên kết hoặc mã bài tập mà không cần tài khoản."
+          }
+        ]
+      },
+      {
+        "id": "sharing-teachers",
+        "navLabel": "Chia sẻ cộng đồng",
+        "title": "Chia sẻ dễ dàng với đồng nghiệp và phụ huynh",
+        "description": "Xuất bản hoạt động công khai theo thẻ môn học và cấp lớp, tạo mã QR hoặc chia sẻ nhanh qua liên kết và Google Classroom.",
+        "highlights": [
+          "Mọi hoạt động mới mặc định ở chế độ Riêng tư",
+          "Gắn thẻ Độ tuổi, Môn học và Chủ đề trước khi công khai",
+          "Tạo mã QR tức thì để chiếu lên màn hình lớp học"
+        ],
+        "faqs": [
+          {
+            "q": "Tôi có thể giữ hoạt động ở chế độ riêng tư không?",
+            "a": "Có. Hoạt động mới tạo mặc định là Riêng tư và chỉ mình bạn nhìn thấy."
+          }
+        ]
+      },
+      {
+        "id": "embedding-website",
+        "navLabel": "Nhúng lên website",
+        "title": "Nhúng trực tiếp lên LMS và website trường học",
+        "description": "Chèn hoạt động vào Moodle, Canvas, Google Sites hoặc blog lớp học bằng mã IFrame, ảnh thu nhỏ hoặc biểu tượng liên kết.",
+        "highlights": [
+          "Hỗ trợ 3 định dạng nhúng: IFrame, Thumbnail và Small icon",
+          "Hỗ trợ chuẩn oEmbed API để hiển thị xem trước tự động",
+          "Cho phép nhúng kèm mã bài giao để thu thập kết quả ngay trên LMS"
+        ],
+        "faqs": [
+          {
+            "q": "Mã nhúng IFrame có hỗ trợ toàn màn hình không?",
+            "a": "Có. Người học có thể phóng to toàn màn hình ngay bên trong khung nhúng trên LMS."
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "badge": "Về LessonPlay",
+    "title": "Nền tảng học liệu tương tác được xây dựng cho giáo viên hiện đại",
+    "subtitle": "Sứ mệnh của LessonPlay là giúp giáo viên biến mọi ý tưởng giảng dạy thành hoạt động lớp học tương tác, dễ tiếp cận và an toàn cho học sinh.",
+    "metricsTitle": "Quy mô & Năng lực nền tảng",
+    "metrics": [
+      { "value": "12", "label": "Khuôn mẫu tương tác miễn phí" },
+      { "value": "20", "label": "Định dạng phiếu bài tập in A4" },
+      { "value": "45", "label": "Ngôn ngữ lớp học được hỗ trợ" },
+      { "value": "100%", "label": "Không thu thập PII học sinh khi làm bài" }
+    ],
+    "philosophyTitle": "Nguyên lý Tách biệt Nội dung và Khuôn mẫu",
+    "philosophyBody": "Thay vì buộc giáo viên nhập lại câu hỏi cho từng trò chơi riêng lẻ, LessonPlay lưu trữ nội dung ở dạng cấu trúc chuẩn hóa. Chỉ với một lần soạn, bạn có thể trình chiếu dưới dạng Trắc nghiệm, Nối cặp, Vòng quay may mắn, Thẻ ghi nhớ hoặc in thành phiếu bài tập giấy.",
+    "complianceTitle": "Cam kết An toàn Giáo dục & Quyền riêng tư",
+    "complianceBody": "Học sinh làm bài qua mã giao không bao giờ phải tạo tài khoản hay cung cấp email. Kiến trúc dữ liệu tuân thủ các nguyên tắc bảo vệ trẻ em và hồ sơ học tập (COPPA & FERPA), phân quyền nghiêm ngặt theo từng giáo viên.",
+    "ctaTitle": "Bắt đầu trải nghiệm LessonPlay ngay hôm nay",
+    "ctaPrimary": "Đăng ký miễn phí",
+    "ctaSecondary": "Khám phá cộng đồng"
+  },
+  "templateSeo": {
+    "badge": "Khuôn mẫu chuẩn (Basic+)",
+    "createCta": "Tạo một hoạt động {name}",
+    "examplesTitle": "Ví dụ từ các giáo viên khác",
+    "examplesSubtitle": "Chơi thử ngay các học liệu cộng đồng sử dụng mẫu {name} và tùy chỉnh lại cho lớp của bạn.",
+    "showAllExamples": "Xem thêm trong Cộng đồng",
+    "howItWorksTitle": "Cách hoạt động",
+    "howItWorksSteps": [
+      {
+        "title": "Chọn khuôn mẫu {name}",
+        "description": "Mở trình tạo hoạt động và chọn {name} từ danh sách 12 mẫu chuẩn miễn phí."
+      },
+      {
+        "title": "Nhập nội dung hoặc dùng AI",
+        "description": "Gõ dữ liệu trực tiếp hoặc sử dụng Generate With AI từ chủ đề, tệp PDF/DOCX."
+      },
+      {
+        "title": "Xem trước & chuyển đổi định dạng",
+        "description": "Chạy thử trên sân khấu 16:9, đổi phong cách đồ họa hoặc chuyển sang mẫu tương thích khác."
+      },
+      {
+        "title": "Chia sẻ hoặc in phiếu bài tập",
+        "description": "Gửi liên kết, tạo mã QR, nhúng IFrame vào LMS hoặc in phiếu bài tập giấy."
+      },
+      {
+        "title": "Giao bài và xem thống kê",
+        "description": "Tạo mã giao bài để thu thập điểm số, thời gian và báo cáo chi tiết từng câu hỏi."
+      }
+    ],
+    "useCasesTitle": "Khi nào giáo viên nên dùng {name}?",
+    "comparisonTitle": "So sánh lợi ích",
+    "comparisonHeaders": {
+      "feature": "Tiêu chí",
+      "lessonplay": "LessonPlay",
+      "alternative": "Công cụ trình chiếu thông thường"
+    },
+    "comparisonRows": [
+      {
+        "feature": "Chuyển đổi sang mẫu trò chơi khác bằng 1 nhấp",
+        "lessonplay": "Tự động chuyển đổi không mất dữ liệu",
+        "alternative": "Phải nhập lại toàn bộ từ đầu"
+      },
+      {
+        "feature": "Sinh nội dung nháp bằng AI",
+        "lessonplay": "Tạo theo đúng cấu trúc khuôn mẫu",
+        "alternative": "Phải sao chép thủ công từng dòng"
+      },
+      {
+        "feature": "Hỗ trợ kéo thả + bàn phím + chạm",
+        "lessonplay": "Đầy đủ chuẩn tiếp cận WCAG 2.2 AA",
+        "alternative": "Thường chỉ hỗ trợ chuột"
+      },
+      {
+        "feature": "Chuyển sang phiếu bài tập in A4",
+        "lessonplay": "Sẵn sàng định dạng in & font tiểu học",
+        "alternative": "Cần thiết kế file Word/PDF riêng"
+      },
+      {
+        "feature": "Học sinh làm bài không cần tài khoản",
+        "lessonplay": "Mở link hoặc mã bài là chơi ngay",
+        "alternative": "Bắt buộc đăng nhập phức tạp"
+      },
+      {
+        "feature": "Thống kê kết quả theo từng câu hỏi",
+        "lessonplay": "Biểu đồ & xuất CSV tự động",
+        "alternative": "Phải chấm và tổng hợp thủ công"
+      },
+      {
+        "feature": "Phong cách đồ họa & âm thanh tích hợp",
+        "lessonplay": "Classic, Clouds, Underwater + SFX",
+        "alternative": "Tĩnh hoặc tự chèn âm thanh rời"
+      },
+      {
+        "feature": "Nhúng vào Moodle, Canvas, Google Sites",
+        "lessonplay": "Có sẵn mã IFrame & oEmbed",
+        "alternative": "Khó nhúng tương tác đầy đủ"
+      },
+      {
+        "feature": "Ngôn ngữ Tiếng Việt & đa ngôn ngữ",
+        "lessonplay": "Hỗ trợ đầy đủ dấu Tiếng Việt",
+        "alternative": "Lỗi font hoặc thiếu bản địa hóa"
+      }
+    ],
+    "faqTitle": "Câu hỏi thường gặp",
+    "relatedTitle": "Các khuôn mẫu liên quan",
+    "supportsPrintable": "Hỗ trợ in phiếu bài tập",
+    "noPrintable": "Công cụ trình chiếu lớp học",
+    "supportsAssignment": "Hỗ trợ giao bài chấm điểm",
+    "noAssignment": "Chế độ trình chiếu / luyện tập mở",
+    "templates": {
+      "match-up": {
+        "heroSummary": "Giúp học sinh kết nối chính xác từ khóa với định nghĩa, dịch nghĩa hoặc khái niệm tương ứng thông qua thao tác kéo thả và chọn chạm trực quan.",
+        "useCases": [
+          { "title": "Ôn tập từ vựng song ngữ", "description": "Nối từ tiếng Anh với nghĩa Tiếng Việt ở đầu hoặc cuối tiết học." },
+          { "title": "Ghép khái niệm khoa học", "description": "Kết nối tên cơ quan, hiện tượng tự nhiên với chức năng tương ứng." },
+          { "title": "Luyện mốc sự kiện lịch sử", "description": "Ghép năm lịch sử với sự kiện trọng đại để ghi nhớ trình tự." },
+          { "title": "Ghép công thức toán học", "description": "Nối biểu thức đại số hoặc hình học với kết quả chuẩn." },
+          { "title": "Hoạt động cặp đôi trên bảng tương tác", "description": "Mời học sinh lên bảng chạm chọn từng cặp để cả lớp cùng kiểm tra." }
+        ],
+        "faqs": [
+          { "q": "Nối cặp cần tối thiểu bao nhiêu cặp từ?", "a": "Bạn cần ít nhất 2 cặp từ khóa và định nghĩa để tạo hoạt động Nối cặp." },
+          { "q": "Học sinh dùng điện thoại có kéo thả được không?", "a": "Có. Ngoài kéo thả, học sinh có thể chạm chọn thẻ rồi chạm vào ô đích hoặc dùng phím mũi tên/Enter." },
+          { "q": "Tôi có thể đổi Nối cặp sang Thẻ ghi nhớ không?", "a": "Có. Chỉ cần nhấn Đổi khuôn mẫu ở thanh bên để chuyển sang Thẻ ghi nhớ, Tìm cặp đúng hoặc Trắc nghiệm." },
+          { "q": "Mẫu Nối cặp có chấm điểm tự động khi giao bài không?", "a": "Có. Khi giao Assignment, hệ thống chấm số cặp nối đúng và ghi nhận thời gian hoàn thành." },
+          { "q": "Tôi có thể bật chế độ thử lại khi nối sai không?", "a": "Trong Cài đặt hoạt động, bạn có thể cho phép thử lại hoặc xem đáp án đúng sau khi nộp." },
+          { "q": "Nối cặp có hỗ trợ in phiếu bài tập không?", "a": "Có. Hệ thống tự tạo cột nối từ A-B sẵn sàng để học sinh nối bằng bút trên giấy." },
+          { "q": "Có giới hạn số cặp trong một bài không?", "a": "Bạn có thể thêm nhiều cặp từ; khuyến nghị 4–12 cặp mỗi bài để hiển thị gọn đẹp trên một màn hình." },
+          { "q": "Có thể chèn hình ảnh vào ô từ khóa không?", "a": "Có. Trình soạn thảo hỗ trợ tải ảnh PNG/JPEG/WebP làm gợi ý trực quan." },
+          { "q": "Nối cặp khác gì với Tìm cặp đúng?", "a": "Nối cặp hiển thị toàn bộ các cặp cùng lúc để kéo vào ô, còn Tìm cặp đúng hiển thị từng gợi ý để chạm đáp án loại trừ dần." },
+          { "q": "Có cần gói trả phí để dùng mẫu Nối cặp không?", "a": "Không. Nối cặp nằm trong 12 mẫu chuẩn miễn phí ngay từ gói Basic." }
+        ]
+      },
+      "quiz": {
+        "heroSummary": "Mẫu trắc nghiệm kinh điển với tốc độ phản hồi nhanh, hỗ trợ 2 đến 6 lựa chọn mỗi câu và tương thích chuyển đổi sang nhiều trò chơi khác.",
+        "useCases": [
+          { "title": "Kiểm tra nhanh 5 phút đầu giờ", "description": "Đánh giá mức độ nhớ bài cũ của cả lớp trước khi vào kiến thức mới." },
+          { "title": "Ôn tập cuối chương", "description": "Tổng hợp câu hỏi trọng tâm kèm thống kê tỷ lệ đúng theo từng câu." },
+          { "title": "Bài tập về nhà tự chấm điểm", "description": "Giao link cho học sinh tự làm và nhận ngay giải thích đáp án." },
+          { "title": "Luyện ngữ pháp và đọc hiểu", "description": "Chọn đáp án điền vào câu hoặc xác định ý chính đoạn văn." },
+          { "title": "Khảo sát hiểu bài cuối buổi (Exit Ticket)", "description": "Phát hiện nhanh câu hỏi nào có nhiều học sinh trả lời nhầm nhất." }
+        ],
+        "faqs": [
+          { "q": "Mỗi câu hỏi Trắc nghiệm hỗ trợ tối đa mấy đáp án?", "a": "Mỗi câu hỗ trợ từ 2 đến 6 phương án lựa chọn." },
+          { "q": "Tôi có thể bật ký hiệu A, B, C trước đáp án không?", "a": "Có. Trong Cài đặt hoạt động, mục Định dạng bố cục cho phép chọn hiển thị A, B, C hoặc ẩn." },
+          { "q": "Làm sao để chống học sinh nhìn bài nhau?", "a": "Bạn có thể bật xáo trộn thứ tự câu hỏi, xáo trộn đáp án và làm mờ màn hình khi rời tab." },
+          { "q": "Có thể đổi Trắc nghiệm sang Đố vui truyền hình không?", "a": "Có. Cả hai dùng chung cấu trúc câu hỏi nên chuyển đổi tức thì chỉ với 1 nhấp." },
+          { "q": "Tôi có thể giới hạn số mạng chơi không?", "a": "Có. Gói Standard/Pro hỗ trợ thanh trượt số mạng từ 1 đến 5 hoặc Không giới hạn." },
+          { "q": "Trắc nghiệm có hỗ trợ đồng hồ đếm ngược không?", "a": "Có. Bạn có thể chọn Không đếm giờ, Đếm lên hoặc Đếm ngược theo số giây." },
+          { "q": "Học sinh có thể xem lại đáp án đúng sau khi làm xong không?", "a": "Có, khi bạn bật tùy chọn Hiện đáp án sau khi kết thúc." },
+          { "q": "Có thể tạo câu hỏi trắc nghiệm bằng AI không?", "a": "Có. Với gói Standard/Pro, AI tạo bộ câu hỏi hoàn chỉnh từ chủ đề hoặc tệp tài liệu." },
+          { "q": "Mẫu Trắc nghiệm có in ra giấy được không?", "a": "Có. Bạn có thể in phiếu trắc nghiệm với 1, 2 hoặc 4 bản trên mỗi trang A4." },
+          { "q": "Số lượng câu tối thiểu để tạo Trắc nghiệm là bao nhiêu?", "a": "Chỉ cần tối thiểu 1 câu hỏi, khuyến nghị từ 5–15 câu cho một hoạt động lớp học." }
+        ]
+      },
+      "flash-cards": {
+        "heroSummary": "Bộ thẻ lật hai mặt trực quan giúp học sinh tự ôn luyện kiến thức, ghi nhớ định nghĩa và phản xạ từ vựng theo nhịp độ cá nhân.",
+        "useCases": [
+          { "title": "Học từ vựng ngoại ngữ", "description": "Mặt trước là từ mới hoặc hình ảnh, mặt sau là nghĩa và ví dụ." },
+          { "title": "Ghi nhớ công thức Hóa - Lý - Toán", "description": "Lật thẻ để tự kiểm tra trước kỳ thi giữa kỳ và cuối kỳ." },
+          { "title": "Ôn tập kiến thức lịch sử - địa lý", "description": "Khám phá nhanh sự kiện, địa danh và đặc điểm nổi bật." },
+          { "title": "Dạy đọc sớm cho mầm non & lớp 1", "description": "Kết hợp font chữ Primary (Andika) nét đơn thân thiện trẻ nhỏ." },
+          { "title": "Chiếu thẻ luyện phản xạ cả lớp", "description": "Giáo viên chiếu từng thẻ, cả lớp đồng thanh trả lời rồi lật kiểm tra." }
+        ],
+        "faqs": [
+          { "q": "Thẻ ghi nhớ có thể lật bằng bàn phím không?", "a": "Có. Nhấn Space hoặc Enter để lật thẻ và dùng nút điều hướng để chuyển thẻ." },
+          { "q": "Thẻ ghi nhớ có tạo được bảng xếp hạng không?", "a": "Đây là công cụ ôn tập tự định hướng nên không chấm điểm xếp hạng; bạn có thể đổi sang Trắc nghiệm nếu cần chấm điểm." },
+          { "q": "Có thể chuyển hoạt động Nối cặp sang Thẻ ghi nhớ không?", "a": "Có. Hầu hết các bộ dữ liệu (Cặp từ, Câu hỏi, Danh sách) đều chuyển sang Thẻ ghi nhớ được." },
+          { "q": "Thẻ ghi nhớ có in thành thẻ cắt giấy được không?", "a": "Có. Chế độ in tạo bố cục thẻ gọn gàng để cắt dán học tập." },
+          { "q": "Có thể xáo trộn thứ tự thẻ không?", "a": "Có. Bật tùy chọn xáo trộn để mỗi lượt ôn có thứ tự mới." },
+          { "q": "Mặt trước và mặt sau có hiển thị được tiếng Việt có dấu chuẩn không?", "a": "Có. Hệ thống dùng font Nunito và Andika hỗ trợ đầy đủ bảng mã tiếng Việt." },
+          { "q": "Tôi có thể gắn hình ảnh lên thẻ không?", "a": "Có, trình soạn thảo hỗ trợ hình ảnh minh họa cho từng mục." },
+          { "q": "Có giới hạn số thẻ tối thiểu không?", "a": "Chỉ cần tối thiểu 1 thẻ là có thể trình chiếu." },
+          { "q": "Thẻ ghi nhớ có hoạt động trên điện thoại không?", "a": "Có, giao diện thẻ tự động co giãn vừa vặn màn hình 390px trở lên." },
+          { "q": "Thẻ ghi nhớ có miễn phí ở gói Basic không?", "a": "Có, hoàn toàn miễn phí trong 12 mẫu chuẩn." }
+        ]
+      },
+      "speaking-cards": {
+        "heroSummary": "Rút ngẫu nhiên từng thẻ gợi ý từ bộ bài xáo trộn để khuấy động hoạt động nói, thuyết trình và thảo luận nhóm trong lớp.",
+        "useCases": [
+          { "title": "Luyện nói tiếng Anh giao tiếp", "description": "Mỗi học sinh bốc 1 thẻ câu hỏi và trả lời trong 30 giây." },
+          { "title": "Hoạt động kể chuyện sáng tạo", "description": "Rút thẻ nhân vật hoặc tình huống để học sinh kể nối tiếp." },
+          { "title": "Khởi động tranh biện THCS/THPT", "description": "Bốc chủ đề ngẫu nhiên để chia nhóm nêu quan điểm ủng hộ/phản đối." },
+          { "title": "Sinh hoạt lớp & kết nối đầu tuần", "description": "Các câu hỏi mở vui vẻ giúp học sinh mạnh dạn chia sẻ trước lớp." },
+          { "title": "Kiểm tra vấn đáp miệng", "description": "Đảm bảo công bằng khi rút câu hỏi ngẫu nhiên không trùng lặp." }
+        ],
+        "faqs": [
+          { "q": "Thẻ đã rút có bị lặp lại trong cùng lượt không?", "a": "Hệ thống rút lần lượt qua bộ thẻ đã xáo trộn cho đến khi hết bộ hoặc nhấn xáo trộn lại." },
+          { "q": "Thẻ luyện nói khác gì Thẻ ghi nhớ?", "a": "Thẻ luyện nói tập trung vào việc rút ngẫu nhiên gợi ý thảo luận kèm ghi chú hướng dẫn, còn Thẻ ghi nhớ dùng để lật mặt kiểm tra đáp án." },
+          { "q": "Có thể giao Thẻ luyện nói như bài tập về nhà chấm điểm không?", "a": "Đây là công cụ dẫn dắt nói trên lớp nên không có chế độ chấm điểm tự động." },
+          { "q": "Tôi có thể in bộ thẻ luyện nói ra giấy không?", "a": "Có, bạn có thể in làm bộ thẻ bốc thăm cho các nhóm thảo luận." },
+          { "q": "Có thể thêm gợi ý từ khóa cho học sinh yếu hơn không?", "a": "Có, mỗi thẻ có thêm phần mô tả gợi ý (detail) hiển thị ngay bên dưới câu hỏi." },
+          { "q": "Có cần gói Pro để sử dụng Thẻ luyện nói không?", "a": "Không, mẫu này có sẵn từ gói Basic miễn phí." },
+          { "q": "Tôi có thể đổi bộ Trắc nghiệm sang Thẻ luyện nói không?", "a": "Có, chỉ với 1 nhấp ở thanh Đổi khuôn mẫu." },
+          { "q": "Có hỗ trợ hiệu ứng âm thanh khi rút thẻ không?", "a": "Có, âm thanh tổng hợp nhẹ nhàng phát mỗi khi rút thẻ mới và có thể tắt bất cứ lúc nào." },
+          { "q": "Thẻ luyện nói có hỗ trợ chế độ toàn màn hình khi chiếu máy chiếu?", "a": "Có, nút toàn màn hình nằm ngay ở góc dưới bên phải sân khấu." },
+          { "q": "Tối thiểu cần bao nhiêu thẻ?", "a": "Chỉ cần tối thiểu 1 thẻ, khuyến nghị 6–15 thẻ cho một tiết học." }
+        ]
+      },
+      "group-sort": {
+        "heroSummary": "Phân loại các mục vào từ 2 đến 8 nhóm danh mục rõ ràng bằng thao tác kéo thả hoặc chọn chạm từng mục để rèn tư duy hệ thống.",
+        "useCases": [
+          { "title": "Phân loại từ loại (Danh từ, Động từ, Tính từ)", "description": "Giúp học sinh nhận diện chức năng ngữ pháp nhanh chóng." },
+          { "title": "Phân nhóm sinh vật & môi trường sống", "description": "Động vật/Thực vật, động vật trên cạn/dưới nước trong môn Khoa học." },
+          { "title": "Phân loại số chẵn, số lẻ hoặc số nguyên tố", "description": "Thực hành nhận biết tính chất số học ở tiểu học và THCS." },
+          { "title": "Phân biệt thiết bị đầu vào và đầu ra", "description": "Ứng dụng trực tiếp trong môn Tin học." },
+          { "title": "Phân loại phát âm đuôi -ed / -s/-es", "description": "Sắp xếp từ tiếng Anh vào đúng cột phiên âm." }
+        ],
+        "faqs": [
+          { "q": "Phân loại nhóm hỗ trợ tối đa bao nhiêu nhóm?", "a": "Hệ thống hỗ trợ từ 2 đến 8 nhóm phân loại trong một hoạt động." },
+          { "q": "Nếu học sinh không kéo thả được bằng chuột thì sao?", "a": "Mọi mục đều hỗ trợ chọn bằng chạm/nhấp hoặc bàn phím rồi chọn nhóm đích." },
+          { "q": "Phân loại nhóm có chấm điểm chính xác từng mục không?", "a": "Có, hệ thống tính điểm dựa trên số mục đặt đúng nhóm và hỗ trợ bảng xếp hạng." },
+          { "q": "Có thể chuyển Phân loại nhóm sang Trắc nghiệm không?", "a": "Có. Bộ dữ liệu nhóm có thể tự động chuyển thành câu hỏi trắc nghiệm chọn nhóm đúng." },
+          { "q": "Có in thành bài tập bảng phân loại được không?", "a": "Có, mẫu in hiển thị khung các nhóm và ngân hàng từ để học sinh điền." },
+          { "q": "Mỗi nhóm chứa tối đa bao nhiêu mục?", "a": "Tối đa 30 mục mỗi nhóm, khuyến nghị 3–6 mục mỗi nhóm để dễ quan sát." },
+          { "q": "Có hiệu ứng đúng/sai ngay lập tức không?", "a": "Có, màn hình và âm thanh phản hồi tức thì cùng thông báo aria-live." },
+          { "q": "Học sinh làm bài qua Assignment có thấy đáp án đúng sau khi xong không?", "a": "Có, nếu giáo viên bật tùy chọn Hiện đáp án." },
+          { "q": "Có đổi được sang phong cách Underwater hay Clouds không?", "a": "Có, tương thích cả 3 phong cách đồ họa." },
+          { "q": "Mẫu này có miễn phí ở gói Basic không?", "a": "Có, thuộc danh sách 12 mẫu chuẩn miễn phí." }
+        ]
+      },
+      "complete-the-sentence": {
+        "heroSummary": "Rèn kỹ năng đọc hiểu, ngữ pháp và vốn từ theo ngữ cảnh bằng cách đưa từ còn thiếu vào đúng vị trí chỗ trống trong câu.",
+        "useCases": [
+          { "title": "Luyện chia động từ và giới từ tiếng Anh", "description": "Hoàn thành câu hoàn chỉnh với các từ gây nhiễu hợp lý." },
+          { "title": "Điền từ gợi tả, từ láy Tiếng Việt", "description": "Giúp học sinh tiểu học dùng từ giàu hình ảnh hơn." },
+          { "title": "Củng cố định nghĩa Khoa học & Địa lý", "description": "Điền thuật ngữ chính xác vào câu mô tả hiện tượng." },
+          { "title": "Ôn tập mốc sự kiện Lịch sử", "description": "Điền tên nhân vật hoặc địa danh lịch sử vào nhận định." },
+          { "title": "Kiểm tra đọc hiểu nhanh", "description": "Đánh giá khả năng suy luận ngữ nghĩa dựa vào ngữ cảnh câu." }
+        ],
+        "faqs": [
+          { "q": "Cách đánh dấu chỗ trống khi soạn bài như thế nào?", "a": "Chỉ cần đặt từ cần ẩn trong cặp ngoặc nhọn kép, ví dụ: Con mèo nằm {{dưới}} cái bàn." },
+          { "q": "Tôi có thể thêm từ gây nhiễu (distractors) không?", "a": "Có, bạn có thể thêm các từ nhiễu bên cạnh những từ đáp án đúng." },
+          { "q": "Mẫu này có chấm điểm và giao bài được không?", "a": "Có, hỗ trợ giao Assignment, tính điểm chính xác và bảng xếp hạng." },
+          { "q": "Học sinh chạm vào chỗ trống có điền được từ không?", "a": "Có. Ngoài kéo thả, học sinh có thể chọn từ trong ngân hàng từ rồi chạm vào chỗ trống để điền." },
+          { "q": "Có thể chuyển sang mẫu Sắp xếp câu (Unjumble) không?", "a": "Có, hệ thống khôi phục câu hoàn chỉnh để chuyển sang Unjumble chỉ bằng 1 nhấp." },
+          { "q": "Có in thành phiếu bài tập điền từ được không?", "a": "Có, phiếu in hiển thị câu có gạch chân chỗ trống kèm ngân hàng từ ở trên." },
+          { "q": "Một câu có thể chứa nhiều hơn 1 chỗ trống không?", "a": "Có, bạn có thể đánh dấu nhiều từ khóa {{...}} trong cùng một câu." },
+          { "q": "AI có tự tạo được câu điền từ không?", "a": "Có, AI tạo sẵn đúng cú pháp {{từ}} kèm từ gây nhiễu." },
+          { "q": "Có hỗ trợ tiếng Việt có dấu đầy đủ không?", "a": "Có, xử lý chính xác mọi dấu thanh và cụm từ tiếng Việt." },
+          { "q": "Mẫu này có nằm trong gói miễn phí không?", "a": "Có, nằm trong 12 mẫu chuẩn miễn phí." }
+        ]
+      },
+      "spin-the-wheel": {
+        "heroSummary": "Vòng quay nhiều màu sắc đầy hứng khởi giúp chọn ngẫu nhiên học sinh, câu hỏi khởi động hoặc nhiệm vụ lớp học công bằng.",
+        "useCases": [
+          { "title": "Gọi tên học sinh phát biểu ngẫu nhiên", "description": "Tạo sự hồi hộp tích cực và đảm bảo mọi bạn đều có cơ hội." },
+          { "title": "Khởi động đầu giờ (Brain Break)", "description": "Quay chọn một thử thách vận động hoặc câu đố vui 30 giây." },
+          { "title": "Chọn chủ đề thuyết trình nhóm", "description": "Phân chia đề tài ngẫu nhiên công bằng giữa các tổ." },
+          { "title": "Ôn tập từ vựng nhanh", "description": "Quay trúng từ nào, cả lớp đặt một câu với từ đó." },
+          { "title": "Vòng quay thưởng điểm cộng", "description": "Tạo phần thưởng bất ngờ cho nhóm hoàn thành nhiệm vụ tốt." }
+        ],
+        "faqs": [
+          { "q": "Có thể loại bỏ mục đã quay trúng khỏi vòng quay không?", "a": "Có. Bạn có thể bấm nút loại bỏ (Eliminate) sau mỗi lượt quay để không trùng lặp." },
+          { "q": "Vòng quay có âm thanh tick khi quay không?", "a": "Có, âm thanh tick tổng hợp theo tốc độ quay và có thể tắt/bật ở góc dưới." },
+          { "q": "Vì sao Vòng quay không có nút Giao bài (Assignment)?", "a": "Vòng quay là công cụ điều phối trực tiếp trên lớp của giáo viên nên không chấm điểm học sinh." },
+          { "q": "Vòng quay có hỗ trợ in phiếu không?", "a": "Không, vì vòng quay là công cụ tương tác trực tiếp trên màn hình." },
+          { "q": "Cần tối thiểu bao nhiêu lát cắt trên vòng quay?", "a": "Tối thiểu 2 mục để quay vòng quay." },
+          { "q": "Tôi có thể chuyển bộ câu hỏi Trắc nghiệm sang Vòng quay không?", "a": "Có, chỉ với 1 nhấp ở thanh Đổi khuôn mẫu." },
+          { "q": "Người dùng có giảm hiệu ứng chuyển động (reduced-motion) có dùng được không?", "a": "Có, vòng quay vẫn chọn ngẫu nhiên kết quả chính xác mà không gây chóng mặt." },
+          { "q": "Có quay được bằng bàn phím không?", "a": "Có, nhấn phím Enter/Space trên nút Quay." },
+          { "q": "Vòng quay chạy có mượt trên máy chiếu bảng tương tác không?", "a": "Có, được dựng bằng SVG sắc nét ở mọi độ phân giải." },
+          { "q": "Có giới hạn số lần quay không?", "a": "Không giới hạn số lần quay và có nút khôi phục toàn bộ mục." }
+        ]
+      },
+      "unjumble": {
+        "heroSummary": "Sắp xếp các từ bị xáo trộn trở về đúng trật tự ngữ pháp để hoàn thành câu chuẩn xác, lý tưởng cho ngoại ngữ và Tập làm văn.",
+        "useCases": [
+          { "title": "Luyện trật tự câu Tiếng Anh", "description": "Thực hành cấu trúc câu khẳng định, phủ định và câu hỏi." },
+          { "title": "Luyện viết câu Tiếng Việt tiểu học", "description": "Sắp xếp các cụm từ thành câu kể, câu hỏi hoàn chỉnh." },
+          { "title": "Ghi nhớ chuỗi quy trình ngắn", "description": "Sắp xếp các bước ngắn theo đúng trình tự logic." },
+          { "title": "Ôn tập thành ngữ, tục ngữ", "description": "Ghép lại các tiếng bị đảo lộn để hoàn thiện câu tục ngữ." },
+          { "title": "Bài tập củng cố sau bài đọc", "description": "Nhớ lại các câu quan trọng vừa học trong bài khóa." }
+        ],
+        "faqs": [
+          { "q": "Học sinh sắp xếp từ bằng cách nào?", "a": "Có thể kéo thả thẻ từ hoặc chạm chọn lần lượt để đổi vị trí cực nhanh." },
+          { "q": "Tôi có thể thêm gợi ý (clue) cho mỗi câu không?", "a": "Có, bạn có thể nhập gợi ý nghĩa hoặc ngữ cảnh bên dưới câu." },
+          { "q": "Sắp xếp câu có tự động chấm điểm khi giao bài không?", "a": "Có, hệ thống kiểm tra đúng trật tự câu và lưu điểm vào Kết quả." },
+          { "q": "Có hỗ trợ in phiếu bài tập sắp xếp câu không?", "a": "Có, phiếu in hiển thị các từ đã xáo trộn cùng dòng kẻ để học sinh viết lại." },
+          { "q": "Khi soạn bài tôi có cần tự xáo trộn từ không?", "a": "Không! Bạn chỉ cần nhập câu đúng chuẩn, hệ thống tự động tách từ và xáo trộn." },
+          { "q": "Có chuyển sang Thẻ luyện nói hoặc Thẻ ghi nhớ được không?", "a": "Có, có thể chuyển qua lại nhanh chóng trên thanh Đổi khuôn mẫu." },
+          { "q": "Mẫu này có chạy tốt trên điện thoại màn hình nhỏ không?", "a": "Có, các thẻ từ tự động xuống dòng gọn gàng và có vùng chạm tối thiểu 44px." },
+          { "q": "AI có tạo được bài Sắp xếp câu không?", "a": "Có, chỉ cần chọn mẫu Sắp xếp câu trong hộp thoại Generate With AI." },
+          { "q": "Cần tối thiểu bao nhiêu câu để tạo hoạt động?", "a": "Tối thiểu 1 câu, khuyến nghị 5–10 câu." },
+          { "q": "Có mất phí không?", "a": "Không, nằm trong 12 mẫu chuẩn miễn phí." }
+        ]
+      },
+      "find-the-match": {
+        "heroSummary": "Trò chơi chạm nhanh tìm đáp án khớp với gợi ý hiện tại để loại bỏ dần toàn bộ bảng ghép, tạo nhịp độ lớp học sôi động.",
+        "useCases": [
+          { "title": "Phản xạ từ vựng tốc độ", "description": "Tìm nhanh nghĩa hoặc hình ảnh khớp với từ khóa đang hiển thị." },
+          { "title": "Tính nhẩm bảng cửu chương", "description": "Hiện phép tính 7 × 8, học sinh chạm nhanh vào thẻ số 56." },
+          { "title": "Ghép nguyên tố hóa học & ký hiệu", "description": "Khớp Fe với Sắt, O với Oxi trong thời gian ngắn nhất." },
+          { "title": "Ôn tập thủ đô và quốc gia", "description": "Loại bỏ dần các thẻ đáp án trên màn hình đến khi hoàn thành." },
+          { "title": "Thi đua tính thời gian trên bảng xếp hạng", "description": "Khuyến khích học sinh vừa chính xác vừa nhanh tay." }
+        ],
+        "faqs": [
+          { "q": "Tìm cặp đúng khác gì Nối cặp?", "a": "Tìm cặp đúng hiển thị từng gợi ý một để học sinh chạm vào đáp án khớp và loại bỏ dần thẻ trên bảng." },
+          { "q": "Số mạng (Lives) hoạt động thế nào trong mẫu này?", "a": "Khi chọn sai đáp án (nếu có bật giới hạn mạng), học sinh mất 1 mạng; hết mạng trò chơi kết thúc." },
+          { "q": "Có chuyển từ Trắc nghiệm sang Tìm cặp đúng được không?", "a": "Có, bộ dữ liệu cặp từ và câu hỏi đều chuyển đổi được." },
+          { "q": "Mẫu này có hỗ trợ Assignment và Bảng xếp hạng không?", "a": "Có, hỗ trợ đầy đủ giao bài và xếp hạng theo điểm và thời gian." },
+          { "q": "Có thể in phiếu bài tập từ Tìm cặp đúng không?", "a": "Có, hệ thống tạo phiếu nối cặp tương ứng để in." },
+          { "q": "Cần tối thiểu bao nhiêu cặp mục?", "a": "Tối thiểu 2 cặp để bắt đầu." },
+          { "q": "Có dùng được bằng bàn phím không?", "a": "Có, mọi thẻ đáp án đều focus và kích hoạt được bằng Tab + Enter." },
+          { "q": "Âm thanh đúng/sai có hỗ trợ không?", "a": "Có, phát âm thanh rõ ràng mỗi khi chạm đúng hoặc sai." },
+          { "q": "Có hỗ trợ phong cách Clouds và Underwater không?", "a": "Có, đầy đủ cả 3 phong cách." },
+          { "q": "Có thuộc gói miễn phí không?", "a": "Có, nằm trong 12 mẫu chuẩn." }
+        ]
+      },
+      "anagram": {
+        "heroSummary": "Ghép lại các chữ cái bị đảo lộn thành từ hoặc cụm từ hoàn chỉnh, hỗ trợ chuẩn Unicode Tiếng Việt có dấu và giữ nguyên khoảng trắng giữa các tiếng.",
+        "useCases": [
+          { "title": "Luyện chính tả Tiếng Anh", "description": "Học sinh rèn ghi nhớ thứ tự chữ cái qua gợi ý nghĩa." },
+          { "title": "Luyện đánh vần & ghép vần Tiếng Việt", "description": "Bảo toàn trọn vẹn dấu thanh (sắc, huyền, hỏi, ngã, nặng) trên từng chữ cái." },
+          { "title": "Giải mã từ khóa khoa học", "description": "Tìm ra thuật ngữ bài học sau khi đọc định nghĩa gợi ý." },
+          { "title": "Khởi động đố chữ đầu giờ", "description": "Tạo sự tò mò trước khi giới thiệu chủ đề bài mới." },
+          { "title": "Ôn tập tên danh nhân, địa danh", "description": "Ghi nhớ chính xác cách viết tên riêng lịch sử - địa lý." }
+        ],
+        "faqs": [
+          { "q": "Mẫu Đảo chữ có bị lỗi dấu Tiếng Việt khi tách chữ cái không?", "a": "Không. Hệ thống chuẩn hóa NFC và giữ nguyên dấu thanh gắn liền trên từng ký tự Tiếng Việt." },
+          { "q": "Với cụm từ nhiều chữ như 'Quả táo' thì sao?", "a": "Khoảng trắng giữa các tiếng được giữ cố định trực quan để học sinh biết cấu trúc cụm từ." },
+          { "q": "Học sinh có thể chạm chữ cái thay vì kéo thả không?", "a": "Có, chạm vào chữ cái để đưa vào ô trống hoặc hoán đổi vị trí rất tiện trên điện thoại." },
+          { "q": "Tôi có thể thêm gợi ý cho mỗi từ không?", "a": "Có, mỗi từ đều hỗ trợ mô tả gợi ý và hình ảnh minh họa." },
+          { "q": "Có thể chuyển từ Nối cặp sang Đảo chữ không?", "a": "Có, hệ thống lấy từ khóa hoặc nghĩa ngắn làm từ cần ghép và cột còn lại làm gợi ý." },
+          { "q": "Đảo chữ có hỗ trợ giao bài chấm điểm không?", "a": "Có, hỗ trợ Assignment và Leaderboard." },
+          { "q": "Có in thành phiếu bài tập đố chữ được không?", "a": "Có, phiếu in hiển thị chữ cái đã xáo trộn kèm gợi ý và ô trống." },
+          { "q": "Từ tối đa dài bao nhiêu ký tự?", "a": "Hỗ trợ từ và cụm từ ngắn tối đa 40 ký tự." },
+          { "q": "Có hỗ trợ font chữ tiểu học Andika không?", "a": "Có, chọn font Primary giúp chữ a, g nét đơn rất dễ đọc cho trẻ nhỏ." },
+          { "q": "Có miễn phí trong gói Basic không?", "a": "Có, thuộc 12 mẫu chuẩn." }
+        ]
+      },
+      "gameshow-quiz": {
+        "heroSummary": "Trắc nghiệm phong cách truyền hình kịch tính với đồng hồ đếm ngược, điểm thưởng chuỗi trả lời đúng và các quyền trợ giúp 50:50, Nhân đôi điểm.",
+        "useCases": [
+          { "title": "Tổ chức Rung chuông vàng tại lớp", "description": "Cả lớp cùng thi đấu qua từng câu hỏi gay cấn." },
+          { "title": "Ôn tập cuối học kỳ đầy năng lượng", "description": "Biến tiết ôn tập quen thuộc thành một gameshow thực thụ." },
+          { "title": "Thi đua giữa các tổ/nhóm", "description": "Sử dụng quyền trợ giúp 50:50 và x2 điểm để tạo chiến thuật." },
+          { "title": "Kiểm tra nhanh kiến thức tổng hợp", "description": "Tích hợp điểm thưởng tốc độ giúp phân loại mức độ thành thạo." },
+          { "title": "Bài giao về nhà có yếu tố game hóa", "description": "Tăng tỷ lệ học sinh tự giác hoàn thành bài tập." }
+        ],
+        "faqs": [
+          { "q": "Đố vui truyền hình có những quyền trợ giúp nào?", "a": "Học sinh có thể sử dụng 50:50 (loại bỏ một nửa đáp án sai) và 2x (nhân đôi điểm cho câu hiện tại)." },
+          { "q": "Điểm số được tính như thế nào?", "a": "Bao gồm điểm trả lời đúng, điểm thưởng tốc độ/chuỗi và hệ số x2 khi kích hoạt." },
+          { "q": "Tôi có thể đổi hoạt động Trắc nghiệm thường sang Gameshow không?", "a": "Có, chỉ cần 1 nhấp ở thanh Đổi khuôn mẫu mà không cần nhập lại câu hỏi." },
+          { "q": "Có hỗ trợ âm thanh hiệu ứng gameshow không?", "a": "Có, âm thanh tổng hợp tạo không khí hồi hộp và ăn mừng chiến thắng." },
+          { "q": "Có giao làm Assignment được không?", "a": "Có, hỗ trợ đầy đủ giao bài và bảng xếp hạng." },
+          { "q": "Có thể in thành đề trắc nghiệm giấy không?", "a": "Có, xuất phiếu bài tập trắc nghiệm A4 như mẫu Quiz." },
+          { "q": "Quyền trợ giúp dùng được mấy lần mỗi lượt chơi?", "a": "Mỗi quyền trợ giúp (50:50 và x2) dùng được một lần trong mỗi lượt chơi." },
+          { "q": "Có hoạt động tốt trên màn hình di động không?", "a": "Có, nút đáp án và nút trợ giúp đều đạt kích thước tối thiểu 44x44px." },
+          { "q": "Nếu tắt âm thanh thì sao?", "a": "Nút bật/tắt âm thanh ở góc dưới phải cho phép tắt tiếng tức thì." },
+          { "q": "Gameshow quiz có nằm trong gói Basic miễn phí không?", "a": "Có, đây là một trong 12 mẫu chuẩn miễn phí." }
+        ]
+      },
+      "open-the-box": {
+        "heroSummary": "Những chiếc hộp bí mật đánh số tạo sự háo hức để học sinh lần lượt chạm mở và khám phá câu hỏi hoặc thử thách bên trong.",
+        "useCases": [
+          { "title": "Hộp quà bí mật ôn tập kiến thức", "description": "Học sinh chọn số hộp yêu thích để mở câu hỏi trả lời." },
+          { "title": "Luyện nói hoặc phản xạ bất ngờ", "description": "Mỗi hộp chứa một tình huống giao tiếp hoặc hình ảnh." },
+          { "title": "Chia nhóm chọn lượt công bằng", "description": "Các đội thay phiên mở hộp số từ 1 đến N để ghi điểm." },
+          { "title": "Hoạt động tổng kết cuối tuần", "description": "Kết hợp câu hỏi ôn bài và thử thách vui." },
+          { "title": "Giao bài tự khám phá", "description": "Học sinh mở lần lượt tất cả các hộp để hoàn thành nhiệm vụ." }
+        ],
+        "faqs": [
+          { "q": "Mở hộp bí mật nhận dữ liệu dạng nào?", "a": "Hỗ trợ cả Danh sách mục mở (ITEM_LIST), Bộ câu hỏi trắc nghiệm (QUESTION_SET) và Cặp từ." },
+          { "q": "Khi mở hộp có câu hỏi trắc nghiệm bên trong không?", "a": "Nếu nguồn dữ liệu là bộ câu hỏi, khi mở hộp sẽ hiện các lựa chọn để trả lời và chấm điểm." },
+          { "q": "Có giao làm Assignment được không?", "a": "Có, hỗ trợ giao bài và bảng xếp hạng." },
+          { "q": "Vì sao mẫu Mở hộp bí mật không có chế độ in?", "a": "Trải nghiệm tương tác dựa trên cơ chế chạm mở từng hộp trực tiếp trên màn hình." },
+          { "q": "Tôi có thể đổi bộ Trắc nghiệm sang Mở hộp bí mật không?", "a": "Có, chuyển đổi chỉ bằng 1 nhấp ở thanh Đổi khuôn mẫu." },
+          { "q": "Tối thiểu cần bao nhiêu hộp?", "a": "Tối thiểu 2 hộp để tạo hoạt động Mở hộp bí mật." },
+          { "q": "Có hiệu ứng âm thanh khi mở hộp không?", "a": "Có, phát âm thanh mở hộp tổng hợp vui tai." },
+          { "q": "Có điều khiển bằng bàn phím được không?", "a": "Có, dùng Tab để chọn hộp và nhấn Enter/Space để mở." },
+          { "q": "Có tương thích 3 phong cách đồ họa không?", "a": "Có, màu sắc hộp và nền thay đổi theo Classic, Clouds hoặc Underwater." },
+          { "q": "Có miễn phí trong gói Basic không?", "a": "Có, thuộc 12 mẫu chuẩn miễn phí." }
+        ]
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Bảng giá minh bạch",
+    "title": "Chọn gói LessonPlay phù hợp cho bạn",
+    "subtitle": "Bắt đầu miễn phí không giới hạn thời gian. Nâng cấp bất cứ lúc nào để mở khóa AI, bản in và 22 mẫu Pro.",
+    "tabs": {
+      "individual": "Gói cá nhân",
+      "school": "Gói trường học"
+    },
+    "billing": {
+      "monthly": "Trả theo tháng",
+      "annually": "Trả theo năm",
+      "saveBadge": "Tiết kiệm ~40%",
+      "perMonth": "/ tháng",
+      "billedAnnually": "Thanh toán theo năm ({total} / năm)",
+      "promoApplied": "Đã áp dụng ưu đãi 10%"
+    },
+    "recommendedBadge": "Khuyên dùng",
+    "freeLabel": "Miễn phí mãi mãi",
+    "currentPlanLabel": "Gói hiện tại",
+    "planNames": {
+      "basic": "Basic",
+      "standard": "Standard",
+      "pro": "Pro"
+    },
+    "planDescriptions": {
+      "basic": "Dành cho giáo viên muốn trải nghiệm tạo học liệu tương tác cơ bản.",
+      "standard": "Dành cho giáo viên dạy thường xuyên cần tạo không giới hạn, AI và in phiếu.",
+      "pro": "Trọn bộ 34 mẫu tương tác bao gồm game hành động Arcade và quyền truy cập sớm."
+    },
+    "planCtas": {
+      "basic": "Bắt đầu miễn phí",
+      "standard": "Chọn gói Standard",
+      "pro": "Chọn gói Pro"
+    },
+    "planHighlights": {
+      "basic": [
+        "Tạo tối đa 3 hoạt động",
+        "12 khuôn mẫu chuẩn (Standard)",
+        "Đổi phong cách đồ họa & Font chữ",
+        "Giao bài tập & xem My Results",
+        "Nhúng IFrame / QR / Google Classroom"
+      ],
+      "standard": [
+        "Tạo không giới hạn hoạt động",
+        "12 khuôn mẫu chuẩn",
+        "Generate With AI (Prompt & PDF/DOCX)",
+        "Tìm kiếm toàn bộ thư viện cộng đồng",
+        "In phiếu bài tập & tải PDF không giới hạn",
+        "Đầy đủ Cài đặt nâng cao & chống gian lận"
+      ],
+      "pro": [
+        "Tất cả quyền lợi của gói Standard",
+        "Mở khóa thêm 22 mẫu Pro (đủ 34 mẫu)",
+        "Các game hành động Arcade: Maze chase, Airplane, Whack-a-mole...",
+        "Trình tạo bài toán tự động & Gắn nhãn sơ đồ",
+        "Quyền truy cập sớm các mẫu mới"
+      ]
+    },
+    "proTemplatesSectionTitle": "22 khuôn mẫu Pro được mở khóa trong gói Pro",
+    "comparisonTitle": "So sánh chi tiết tính năng các gói",
+    "comparisonCols": {
+      "feature": "Tính năng",
+      "basic": "Basic",
+      "standard": "Standard",
+      "pro": "Pro"
+    },
+    "comparisonRows": [
+      { "label": "Số hoạt động được tạo", "basic": "Tối đa 3", "standard": "Không giới hạn", "pro": "Không giới hạn" },
+      { "label": "Khuôn mẫu tương tác", "basic": "12 mẫu chuẩn", "standard": "12 mẫu chuẩn", "pro": "34 mẫu (12 + 22 Pro)" },
+      { "label": "Chuyển đổi mẫu (Switch template)", "basic": true, "standard": true, "pro": true },
+      { "label": "Phong cách đồ họa & Font tiểu học", "basic": true, "standard": true, "pro": true },
+      { "label": "Giao Assignment & My Results", "basic": true, "standard": true, "pro": true },
+      { "label": "Nhúng IFrame & oEmbed", "basic": true, "standard": true, "pro": true },
+      { "label": "Tìm kiếm thư viện cộng đồng", "basic": false, "standard": true, "pro": true },
+      { "label": "Generate With AI (Prompt / Tài liệu)", "basic": false, "standard": true, "pro": true },
+      { "label": "In phiếu bài tập & Xuất PDF", "basic": false, "standard": true, "pro": true },
+      { "label": "Cài đặt nâng cao (Đếm ngược, Mạng, Blur tab)", "basic": false, "standard": true, "pro": true },
+      { "label": "22 mẫu Pro & quyền truy cập sớm", "basic": false, "standard": false, "pro": true }
+    ],
+    "socialProofTitle": "Được tin dùng bởi hơn 600.000+ giáo viên và 9.000+ trường học",
+    "testimonials": [
+      {
+        "quote": "Tôi chỉ mất chưa tới 2 phút để nhập 10 từ vựng mới và chiếu ngay lên bảng tương tác cho lớp 3. Học sinh hào hứng hẳn lên.",
+        "author": "Cô Nguyễn Minh Thư",
+        "role": "Giáo viên Tiếng Anh Tiểu học, TP.HCM"
+      },
+      {
+        "quote": "Tính năng đổi từ Quiz sang Gameshow và in luôn phiếu bài tập cho các bạn ôn ở nhà giúp tôi tiết kiệm hàng giờ soạn bài mỗi tuần.",
+        "author": "Thầy Trần Quốc Bảo",
+        "role": "Giáo viên Toán THCS, Hà Nội"
+      },
+      {
+        "quote": "Học sinh chỉ cần mở mã Assignment trên điện thoại phụ huynh, không cần nhớ mật khẩu, mà tôi vẫn xem được câu nào cả lớp hay sai nhất.",
+        "author": "Ms. Emily Carter",
+        "role": "ESL Coordinator, Da Nang"
+      }
+    ],
+    "mockCheckout": {
+      "title": "Mô phỏng nâng cấp gói (Demo Checkout)",
+      "description": "Đây là môi trường minh họa sản phẩm — không thu phí hoặc xử lý thẻ thanh toán thật.",
+      "selectedPlan": "Gói đã chọn",
+      "billingCycle": "Chu kỳ",
+      "estimatedTotal": "Mức giá tham khảo",
+      "demoApplyButton": "Kích hoạt ngay ở chế độ Demo",
+      "demoApplying": "Đang cập nhật gói...",
+      "demoSuccess": "Đã chuyển tài khoản hiện tại sang gói {plan}! Bạn có thể trải nghiệm ngay.",
+      "demoLoginRequired": "Để chuyển gói thực tế trên phiên làm việc, vui lòng đăng nhập bằng tài khoản demo (hoặc tự đăng ký).",
+      "nonDemoNote": "Chế độ thanh toán trực tuyến đang ở chế độ xem trước. Liên hệ quản trị viên để kích hoạt gói cho tài khoản của bạn.",
+      "goToLogin": "Đi tới trang Đăng nhập",
+      "close": "Đóng"
+    },
+    "school": {
+      "title": "Gói Trường học (School Plans)",
+      "subtitle": "Trang bị cho toàn bộ tổ bộ môn hoặc nhà trường với mức ưu đãi nhiều giáo viên, cấp phép qua mã bản quyền.",
+      "sliderLabel": "Số lượng giáo viên trong trường / tổ bộ môn",
+      "seatsValue": "{count} giáo viên",
+      "seatsUpTo": "Tối đa {count} giáo viên",
+      "seatsMore": "Trên 50 giáo viên (Báo giá riêng)",
+      "discountNote": "Ưu đãi trường học: {note}",
+      "annualTotalLabel": "Tổng chi phí dự kiến / năm",
+      "perTeacherMonthLabel": "Tương đương {price} / giáo viên / tháng",
+      "contactSalesCta": "Yêu cầu báo giá & hóa đơn",
+      "activateSchoolCta": "Đăng ký gói Trường học",
+      "moreCustomPrice": "Liên hệ báo giá",
+      "moreCustomDesc": "Thiết kế riêng theo quy mô cụm trường hoặc sở/phòng giáo dục với chiết khấu bậc cao.",
+      "faqsTitle": "Câu hỏi thường gặp về Gói Trường học",
+      "faqs": [
+        {
+          "q": "Nhà trường có thể thanh toán theo hóa đơn / chuyển khoản hàng năm không?",
+          "a": "Có. Gói Trường học hỗ trợ xuất báo giá chính thức và thanh toán chuyển khoản theo năm tài chính hoặc năm học."
+        },
+        {
+          "q": "Làm sao để mời các giáo viên tham gia gói của trường?",
+          "a": "Quản trị viên nhà trường nhận mã bản quyền (licence key) hoặc mã mời để giáo viên nhập khi đăng ký hoặc trong phần cài đặt."
+        },
+        {
+          "q": "Trường tôi có thể dùng thử trước khi mua số lượng lớn không?",
+          "a": "Mỗi giáo viên có thể tạo tài khoản Basic miễn phí ngay lập tức để kiểm thử trước khi nâng cấp tập trung."
+        },
+        {
+          "q": "Khi có giáo viên nghỉ việc hoặc chuyển công tác thì có chuyển suất bản quyền được không?",
+          "a": "Có. Quản trị viên có thể thu hồi và cấp lại suất bản quyền cho giáo viên mới bất cứ lúc nào."
+        }
+      ],
+      "quoteModalTitle": "Gửi yêu cầu báo giá Trường học (Mô phỏng)",
+      "quoteModalDesc": "Đây là bản xem trước giao diện. Trong bản triển khai thực tế, biểu mẫu sẽ tạo hồ sơ báo giá gửi bộ phận hỗ trợ trường học.",
+      "schoolNameLabel": "Tên trường / đơn vị",
+      "schoolNamePlaceholder": "Ví dụ: Trường Tiểu học Chu Văn An",
+      "contactEmailLabel": "Email liên hệ",
+      "contactEmailPlaceholder": "quantri@truonghoc.edu.vn",
+      "submitQuote": "Gửi yêu cầu mô phỏng",
+      "quoteSuccess": "Đã ghi nhận thông tin mô phỏng cho quy mô {seats} (không gửi dữ liệu ra ngoài)."
+    }
+  },
+  "auth": {
+    "loginTitle": "Đăng nhập vào LessonPlay",
+    "loginSubtitle": "Tiếp tục soạn bài giảng tương tác và theo dõi kết quả học sinh.",
+    "signupTitle": "Đăng ký tài khoản miễn phí",
+    "signupSubtitle": "Tạo không giới hạn hoạt động tương tác, in PDF và dùng AI hoàn toàn miễn phí.",
+    "googleSignIn": "Tiếp tục với Google",
+    "orDivider": "hoặc dùng email",
+    "emailLabel": "Email",
+    "emailPlaceholder": "giaovien@truonghoc.edu.vn",
+    "passwordLabel": "Mật khẩu",
+    "passwordPlaceholder": "Tối thiểu 8 ký tự",
+    "confirmPasswordLabel": "Xác nhận mật khẩu",
+    "displayNameLabel": "Tên hiển thị",
+    "displayNamePlaceholder": "Ví dụ: Cô Minh Anh",
+    "countryLabel": "Quốc gia / Khu vực",
+    "rememberMe": "Ghi nhớ đăng nhập",
+    "forgotPassword": "Quên mật khẩu?",
+    "forgotPasswordTitle": "Khôi phục mật khẩu",
+    "forgotPasswordDesc": "Nhập email đã đăng ký để nhận liên kết đặt lại mật khẩu.",
+    "sendResetLink": "Gửi liên kết đặt lại",
+    "resetLinkSent": "Nếu email tồn tại trong hệ thống, liên kết đặt lại mật khẩu đã được gửi.",
+    "licenceKeyLink": "Đăng ký bằng mã bản quyền trường học",
+    "licenceKeyTitle": "Kích hoạt bằng mã bản quyền trường học",
+    "licenceKeyDesc": "Tài khoản trường học (School Plan) được quản trị viên nhà trường cấp mã mời hoặc nâng cấp qua bảng giá School.",
+    "viewSchoolPlans": "Xem gói Trường học",
+    "acceptTermsPrefix": "Tôi đồng ý với",
+    "termsOfUse": "Điều khoản sử dụng",
+    "privacyPolicy": "Chính sách bảo mật",
+    "andWord": "và",
+    "cookiePolicy": "Chính sách Cookie",
+    "marketingOptIn": "Nhận mẹo giảng dạy và cập nhật mẫu trò chơi mới qua email.",
+    "loginButton": "Đăng nhập",
+    "loggingIn": "Đang đăng nhập...",
+    "signupButton": "Tạo tài khoản miễn phí",
+    "signingUp": "Đang tạo tài khoản...",
+    "noAccount": "Chưa có tài khoản?",
+    "haveAccount": "Đã có tài khoản?",
+    "goToSignup": "Đăng ký miễn phí",
+    "goToLogin": "Đăng nhập ngay",
+    "showPassword": "Hiện mật khẩu",
+    "hidePassword": "Ẩn mật khẩu",
+    "termsRequired": "Vui lòng đồng ý với Điều khoản sử dụng và Chính sách bảo mật.",
+    "passwordMismatch": "Mật khẩu xác nhận không khớp.",
+    "passwordTooShort": "Mật khẩu cần ít nhất 8 ký tự.",
+    "invalidEmail": "Vui lòng nhập địa chỉ email hợp lệ.",
+    "supabaseUnconfigured": "Hệ thống xác thực Supabase chưa được cấu hình trong môi trường cục bộ.",
+    "signupSuccessConfirm": "Tạo tài khoản thành công! Vui lòng kiểm tra hộp thư để xác nhận email.",
+    "close": "Đóng"
+  },
+  "account": {
+    "settingsTitle": "Cài đặt tài khoản",
+    "settingsSubtitle": "Quản lý thông tin hiển thị, khu vực và gói dịch vụ hiện tại.",
+    "emailReadOnly": "Email tài khoản",
+    "planLabel": "Gói hiện tại",
+    "localeLabel": "Ngôn ngữ giao diện",
+    "localeVi": "Tiếng Việt",
+    "localeEn": "English",
+    "saveChanges": "Lưu thay đổi",
+    "savingChanges": "Đang lưu...",
+    "savedSuccess": "Đã lưu thay đổi tài khoản.",
+    "signOut": "Đăng xuất",
+    "demoPlanTitle": "Chuyển nhanh gói Demo (chế độ Demo)",
+    "demoPlanDesc": "Chỉ hiển thị khi NEXT_PUBLIC_DEMO_MODE=true để kiểm thử phân quyền.",
+    "switchToPlan": "Chuyển sang",
+    "planUpdated": "Đã cập nhật gói dùng thử."
+  }
+}

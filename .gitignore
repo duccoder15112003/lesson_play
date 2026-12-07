@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js
+.next/
+out/
+
+# Environment variables
+.env*
+!.env.example
+
+# Testing & Reports
+playwright-report/
+test-results/
+coverage/
+
+# Tooling & Caches
+.turbo/
+supabase/.temp/
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
